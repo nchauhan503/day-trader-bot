@@ -1,5 +1,18 @@
 {
   "date": "2026-11-30",
-  "positions": {},
-  "alerted": []
+  "positions": {
+    "NFLX": {
+      "entry": 60.81,
+      "stop": 60.55,
+      "stop0": 60.55,
+      "risk0": 0.26,
+      "shares": 127,
+      "time": "7:45 AM PT",
+      "bar_end": "2026-11-30T10:45:00-05:00",
+      "entry_fill": null
+    }
+  },
+  "alerted": [
+    "BUY:NFLX"
+  ]
 }

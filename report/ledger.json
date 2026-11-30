@@ -283,5 +283,22 @@
     "reason": "trend failed: close back under VWAP",
     "sold_at": "8:40 AM PT",
     "win": false
+  },
+  {
+    "date": "2026-11-30",
+    "symbol": "NFLX",
+    "entry": 60.81,
+    "stop": 60.55,
+    "target": null,
+    "shares": 127,
+    "bought_at": "7:45 AM PT",
+    "bar_end": "2026-11-30T10:45:00-05:00",
+    "entry_fill": null,
+    "exit_fill": null,
+    "pnl_alert": null,
+    "exit": null,
+    "pnl": null,
+    "r": null,
+    "reason": null
   }
 ]
