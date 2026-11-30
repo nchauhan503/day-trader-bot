@@ -1,0 +1,16 @@
+Pre-market scan - Mon Nov 30, 5:00 AM PT
+Closes through 2026-11-27 | 860 scanned | 233 setups
+WARNING: thin data (860 charts) - source may be throttling this host.
+
+Breakouts (110): AAPL $358.54, WMT $133.13, HD $362.15
+Oversold (21): SNDK $94.39, MSTR $81.62, INTU $271.94
+Bull flags (5): AVGO $312.34, BILL $61.73, GME $26.34
+Reclaimed 20d (89): TSLA $400.00, META $628.96, PLTR $172.17
+Bounce (25): MSTR $81.62, COIN $107.04, MPC $359.80
+
+News:
+- AAPL: Apple Revenue Rose 12%, but the Stock Gained 32%. What Has to Go Right Next?
+- WMT: Beat the Market Like Zacks: McKesson, Accenture, Walmart in Focus
+- SNDK: AI Stocks Celebrate as ChatGPT Turns 4. The Party Could Get Messy.
+
+Free delayed data. Setups, not advice.
