@@ -568,5 +568,126 @@
     "pct": 0.001649,
     "why": "target",
     "spy_up": false
+  },
+  {
+    "strategy": "VWAP",
+    "date": "2026-11-30",
+    "symbol": "AMT",
+    "fill": 186.585,
+    "exit": 187.1688,
+    "r": 0.9832,
+    "pct": 0.003129,
+    "why": "target",
+    "spy_up": true
+  },
+  {
+    "strategy": "VWAP",
+    "date": "2026-11-30",
+    "symbol": "BA",
+    "fill": 168.75,
+    "exit": 169.2759,
+    "r": 0.9813,
+    "pct": 0.003116,
+    "why": "target",
+    "spy_up": true
+  },
+  {
+    "strategy": "VWAP",
+    "date": "2026-11-30",
+    "symbol": "CAT",
+    "fill": 581.05,
+    "exit": 578.5335,
+    "r": -1.004,
+    "pct": -0.004331,
+    "why": "stop",
+    "spy_up": true
+  },
+  {
+    "strategy": "VWAP",
+    "date": "2026-11-30",
+    "symbol": "INTC",
+    "fill": 58.6101,
+    "exit": 58.9409,
+    "r": 0.9707,
+    "pct": 0.005643,
+    "why": "target",
+    "spy_up": true
+  },
+  {
+    "strategy": "VWAP",
+    "date": "2026-11-30",
+    "symbol": "MRK",
+    "fill": 141.925,
+    "exit": 141.2499,
+    "r": -1.015,
+    "pct": -0.004756,
+    "why": "stop",
+    "spy_up": true
+  },
+  {
+    "strategy": "VWAP",
+    "date": "2026-11-30",
+    "symbol": "NFLX",
+    "fill": 60.92,
+    "exit": 61.1747,
+    "r": 0.9622,
+    "pct": 0.00418,
+    "why": "target",
+    "spy_up": true
+  },
+  {
+    "strategy": "VWAP",
+    "date": "2026-11-30",
+    "symbol": "SBUX",
+    "fill": 108.615,
+    "exit": 108.83,
+    "r": 0.5806,
+    "pct": 0.001979,
+    "why": "time",
+    "spy_up": true
+  },
+  {
+    "strategy": "VWAP",
+    "date": "2026-11-30",
+    "symbol": "T",
+    "fill": 23.13,
+    "exit": 23.1909,
+    "r": 0.8589,
+    "pct": 0.002633,
+    "why": "target",
+    "spy_up": true
+  },
+  {
+    "strategy": "S1",
+    "date": "2026-11-30",
+    "symbol": "BA",
+    "fill": 168.73,
+    "exit": 169.8,
+    "r": 1.0288,
+    "pct": 0.006341,
+    "why": "time",
+    "spy_up": true
+  },
+  {
+    "strategy": "S1",
+    "date": "2026-11-30",
+    "symbol": "INTC",
+    "fill": 58.6101,
+    "exit": 59.125,
+    "r": 0.7278,
+    "pct": 0.008785,
+    "why": "time",
+    "spy_up": true
+  },
+  {
+    "strategy": "S1",
+    "date": "2026-11-30",
+    "symbol": "MSFT",
+    "fill": 494.88,
+    "exit": 492.495,
+    "r": -1.0042,
+    "pct": -0.004819,
+    "why": "stop",
+    "spy_up": true
   }
 ]
