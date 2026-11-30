@@ -10,9 +10,20 @@
       "time": "7:45 AM PT",
       "bar_end": "2026-11-30T10:45:00-05:00",
       "entry_fill": 60.82
+    },
+    "INTC": {
+      "entry": 59.04,
+      "stop": 58.7,
+      "stop0": 58.7,
+      "risk0": 0.34,
+      "shares": 97,
+      "time": "8:20 AM PT",
+      "bar_end": "2026-11-30T11:20:00-05:00",
+      "entry_fill": null
     }
   },
   "alerted": [
-    "BUY:NFLX"
+    "BUY:NFLX",
+    "BUY:INTC"
   ]
 }

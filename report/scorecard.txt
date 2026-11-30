@@ -19,4 +19,4 @@ A win is a sell above the buy. A couple of days is not proof of an edge.
 2026-11-27 AAPL  buy $359.18 sell $358.20  $-34.68  -1.01R  stop at $358.20
 2026-11-27 DIS  buy $126.91 sell $126.71  $-17.42  -0.52R  trend failed: close back under VWAP
 
-Still open: NFLX from $60.81
+Still open: NFLX from $60.81, INTC from $59.04
