@@ -20,3 +20,5 @@ A win is a sell above the buy. A couple of days is not proof of an edge.
 2026-11-27 DIS  buy $126.91 sell $126.71  $-17.42  -0.52R  trend failed: close back under VWAP
 2026-11-30 NFLX  buy $60.81 sell $60.85  $2.54  +0.07R  trend failed: close back under VWAP
 2026-11-30 INTC  buy $59.04 sell $58.70  $-34.44  -1.03R  stop at $58.70
+
+Still open: AMZN from $257.60, GOOGL from $297.55, NVDA from $158.87

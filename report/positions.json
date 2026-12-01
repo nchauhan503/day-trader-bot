@@ -1,5 +1,40 @@
 {
   "date": "2026-12-01",
-  "positions": {},
-  "alerted": []
+  "positions": {
+    "AMZN": {
+      "entry": 257.6,
+      "stop": 256.05,
+      "stop0": 256.05,
+      "risk0": 1.55,
+      "shares": 21,
+      "time": "7:45 AM PT",
+      "bar_end": "2026-12-01T10:45:00-05:00",
+      "entry_fill": null
+    },
+    "GOOGL": {
+      "entry": 297.55,
+      "stop": 296.35,
+      "stop0": 296.35,
+      "risk0": 1.2,
+      "shares": 27,
+      "time": "7:45 AM PT",
+      "bar_end": "2026-12-01T10:45:00-05:00",
+      "entry_fill": null
+    },
+    "NVDA": {
+      "entry": 158.87,
+      "stop": 157.62,
+      "stop0": 157.62,
+      "risk0": 1.25,
+      "shares": 26,
+      "time": "7:45 AM PT",
+      "bar_end": "2026-12-01T10:45:00-05:00",
+      "entry_fill": null
+    }
+  },
+  "alerted": [
+    "BUY:AMZN",
+    "BUY:GOOGL",
+    "BUY:NVDA"
+  ]
 }
