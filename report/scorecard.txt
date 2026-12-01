@@ -1,6 +1,6 @@
-Closed: 17. Wins: 7. Losses: 10. Success rate: 41%.
-Honest P&L (next-bar fill + 0.01/share slippage): $70.64. At alert prices: $85.89.
-Average R: +0.14.
+Closed: 19. Wins: 7. Losses: 12. Success rate: 37%.
+Honest P&L (next-bar fill + 0.01/share slippage): $39.20. At alert prices: $55.78.
+Average R: +0.07.
 A win is a sell above the buy. A couple of days is not proof of an edge.
 
 2026-11-11 AMD  buy $544.35 sell $563.89  $97.10  +3.06R  trailing stop at $563.89
@@ -20,5 +20,7 @@ A win is a sell above the buy. A couple of days is not proof of an edge.
 2026-11-27 DIS  buy $126.91 sell $126.71  $-17.42  -0.52R  trend failed: close back under VWAP
 2026-11-30 NFLX  buy $60.81 sell $60.85  $2.54  +0.07R  trend failed: close back under VWAP
 2026-11-30 INTC  buy $59.04 sell $58.70  $-34.44  -1.03R  stop at $58.70
+2026-12-01 GOOGL  buy $297.55 sell $297.34  $-6.48  -0.20R  trend failed: close back under VWAP
+2026-12-01 NVDA  buy $158.87 sell $157.93  $-24.96  -0.76R  trend failed: close back under VWAP
 
-Still open: AMZN from $257.60, GOOGL from $297.55, NVDA from $158.87
+Still open: AMZN from $257.60

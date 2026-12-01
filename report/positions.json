@@ -10,31 +10,13 @@
       "time": "7:45 AM PT",
       "bar_end": "2026-12-01T10:45:00-05:00",
       "entry_fill": 257.6
-    },
-    "GOOGL": {
-      "entry": 297.55,
-      "stop": 296.35,
-      "stop0": 296.35,
-      "risk0": 1.2,
-      "shares": 27,
-      "time": "7:45 AM PT",
-      "bar_end": "2026-12-01T10:45:00-05:00",
-      "entry_fill": 297.57
-    },
-    "NVDA": {
-      "entry": 158.87,
-      "stop": 157.62,
-      "stop0": 157.62,
-      "risk0": 1.25,
-      "shares": 26,
-      "time": "7:45 AM PT",
-      "bar_end": "2026-12-01T10:45:00-05:00",
-      "entry_fill": 158.88
     }
   },
   "alerted": [
     "BUY:AMZN",
     "BUY:GOOGL",
-    "BUY:NVDA"
+    "BUY:NVDA",
+    "SELL:GOOGL",
+    "SELL:NVDA"
   ]
 }
