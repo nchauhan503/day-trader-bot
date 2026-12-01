@@ -332,12 +332,14 @@
     "bought_at": "7:45 AM PT",
     "bar_end": "2026-12-01T10:45:00-05:00",
     "entry_fill": 257.6,
-    "exit_fill": null,
-    "pnl_alert": null,
-    "exit": null,
-    "pnl": null,
-    "r": null,
-    "reason": null
+    "exit_fill": 256.04,
+    "pnl_alert": -32.55,
+    "exit": 256.05,
+    "pnl": -32.76,
+    "r": -1.01,
+    "reason": "stop at $256.05",
+    "sold_at": "8:25 AM PT",
+    "win": false
   },
   {
     "date": "2026-12-01",
