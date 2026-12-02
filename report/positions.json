@@ -10,22 +10,13 @@
       "time": "7:50 AM PT",
       "bar_end": "2026-12-02T10:50:00-05:00",
       "entry_fill": 357.53
-    },
-    "PFE": {
-      "entry": 28.85,
-      "stop": 28.74,
-      "stop0": 28.74,
-      "risk0": 0.11,
-      "shares": 302,
-      "time": "7:55 AM PT",
-      "bar_end": "2026-12-02T10:55:00-05:00",
-      "entry_fill": 28.85
     }
   },
   "alerted": [
     "BUY:UNH",
     "BUY:TSLA",
     "BUY:PFE",
-    "SELL:TSLA"
+    "SELL:TSLA",
+    "SELL:PFE"
   ]
 }
