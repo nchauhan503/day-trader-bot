@@ -19,7 +19,7 @@
       "shares": 16,
       "time": "7:55 AM PT",
       "bar_end": "2026-12-02T10:55:00-05:00",
-      "entry_fill": null
+      "entry_fill": 422.7033
     },
     "PFE": {
       "entry": 28.85,
@@ -29,7 +29,7 @@
       "shares": 302,
       "time": "7:55 AM PT",
       "bar_end": "2026-12-02T10:55:00-05:00",
-      "entry_fill": null
+      "entry_fill": 28.85
     }
   },
   "alerted": [
