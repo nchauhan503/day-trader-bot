@@ -406,12 +406,14 @@
     "bought_at": "7:55 AM PT",
     "bar_end": "2026-12-02T10:55:00-05:00",
     "entry_fill": 422.7033,
-    "exit_fill": null,
-    "pnl_alert": null,
-    "exit": null,
-    "pnl": null,
-    "r": null,
-    "reason": null
+    "exit_fill": 421.86,
+    "pnl_alert": -13.6,
+    "exit": 421.87,
+    "pnl": -13.49,
+    "r": -0.42,
+    "reason": "trend failed: close back under VWAP",
+    "sold_at": "8:25 AM PT",
+    "win": false
   },
   {
     "date": "2026-12-02",

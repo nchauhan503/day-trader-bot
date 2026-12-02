@@ -1,9 +1,8 @@
-Closed: 20. Wins: 7. Losses: 13. Success rate: 35%.
-Honest P&L (next-bar fill + 0.01/share slippage): $6.44. At alert prices: $23.23.
-Average R: +0.02.
+Closed: 21. Wins: 7. Losses: 14. Success rate: 33%.
+Honest P&L (next-bar fill + 0.01/share slippage): $-7.05. At alert prices: $9.63.
+Average R: -0.00.
 A win is a sell above the buy. A couple of days is not proof of an edge.
 
-2026-11-11 AMD  buy $544.35 sell $563.89  $97.10  +3.06R  trailing stop at $563.89
 2026-11-11 AAPL  buy $353.68 sell $354.27  $19.98  +0.59R  trailing stop at $354.27
 2026-11-11 GOOGL  buy $291.85 sell $294.93  $125.46  +3.78R  trailing stop at $294.93
 2026-11-12 INTC  buy $61.96 sell $61.72  $-13.00  -0.40R  trailing stop at $61.72
@@ -23,5 +22,6 @@ A win is a sell above the buy. A couple of days is not proof of an edge.
 2026-12-01 AMZN  buy $257.60 sell $256.05  $-32.76  -1.01R  stop at $256.05
 2026-12-01 GOOGL  buy $297.55 sell $297.34  $-6.48  -0.20R  trend failed: close back under VWAP
 2026-12-01 NVDA  buy $158.87 sell $157.93  $-24.96  -0.76R  trend failed: close back under VWAP
+2026-12-02 TSLA  buy $422.72 sell $421.87  $-13.49  -0.42R  trend failed: close back under VWAP
 
-Still open: UNH from $357.71, TSLA from $422.72, PFE from $28.85
+Still open: UNH from $357.71, PFE from $28.85
