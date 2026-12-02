@@ -23,3 +23,5 @@ A win is a sell above the buy. A couple of days is not proof of an edge.
 2026-12-01 AMZN  buy $257.60 sell $256.05  $-32.76  -1.01R  stop at $256.05
 2026-12-01 GOOGL  buy $297.55 sell $297.34  $-6.48  -0.20R  trend failed: close back under VWAP
 2026-12-01 NVDA  buy $158.87 sell $157.93  $-24.96  -0.76R  trend failed: close back under VWAP
+
+Still open: UNH from $357.71

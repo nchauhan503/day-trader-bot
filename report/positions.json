@@ -1,5 +1,18 @@
 {
   "date": "2026-12-02",
-  "positions": {},
-  "alerted": []
+  "positions": {
+    "UNH": {
+      "entry": 357.71,
+      "stop": 355.62,
+      "stop0": 355.62,
+      "risk0": 2.09,
+      "shares": 15,
+      "time": "7:50 AM PT",
+      "bar_end": "2026-12-02T10:50:00-05:00",
+      "entry_fill": null
+    }
+  },
+  "alerted": [
+    "BUY:UNH"
+  ]
 }

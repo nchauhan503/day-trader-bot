@@ -378,5 +378,22 @@
     "reason": "trend failed: close back under VWAP",
     "sold_at": "8:20 AM PT",
     "win": false
+  },
+  {
+    "date": "2026-12-02",
+    "symbol": "UNH",
+    "entry": 357.71,
+    "stop": 355.62,
+    "target": null,
+    "shares": 15,
+    "bought_at": "7:50 AM PT",
+    "bar_end": "2026-12-02T10:50:00-05:00",
+    "entry_fill": null,
+    "exit_fill": null,
+    "pnl_alert": null,
+    "exit": null,
+    "pnl": null,
+    "r": null,
+    "reason": null
   }
 ]
