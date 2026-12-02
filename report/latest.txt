@@ -1,15 +1,15 @@
-Pre-market scan - Tue Dec 1, 5:00 AM PT
-Closes through 2026-11-30 | 1633 scanned | 310 setups
+Pre-market scan - Wed Dec 2, 5:00 AM PT
+Closes through 2026-12-01 | 1552 scanned | 390 setups
 
-Breakouts (111): TSLA $413.73, PANW $403.96, COHR $242.64
-Oversold (35): SNDK $94.39, MSTR $79.55, INTU $270.54
-Bull flags (14): BILL $62.05, ACM $83.07, MBGL $23.35
-Reclaimed 20d (147): GOOGL $295.16, SPCX $137.92, GOOG $291.78
-Bounce (21): NTNX $46.82, DINO $89.29, HIMS $15.42
+Breakouts (161): TSLA $424.46, GOOGL $299.98, META $647.97
+Oversold (30): SNDK $94.39, WSM $199.72, CTVA $8.26
+Bull flags (11): INSM $170.89, VIK $101.03, BILL $62.10
+Reclaimed 20d (187): MU $731.58, AVGO $341.86, MRVL $153.67
+Bounce (24): MSTR $85.39, INTU $273.72, CRCL $49.52
 
 News:
-- TSLA: Tesla Shareholders Don't Deserve a Takeover Premium From SpaceX, Merger Expert Says
-- PANW: Why Did Palo Alto Stock Jump 10% On Monday?
-- SNDK: 5 Stocks That Will Go To The Moon in 2027
+- TSLA: Electric Vehicles Today - Battery Second-Life Market Powers Sustainability Growth
+- GOOGL: Why this CEO says communities are right to question data centers
+- SNDK: One S&P 500 Stock Dominated 2026 — And It's Not Sandisk Or Micron
 
 Free delayed data. Setups, not advice.
