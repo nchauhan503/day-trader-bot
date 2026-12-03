@@ -1,9 +1,8 @@
-Closed: 25. Wins: 8. Losses: 17. Success rate: 32%.
-Honest P&L (next-bar fill + 0.01/share slippage): $-19.64. At alert prices: $-3.29.
-Average R: -0.02.
+Closed: 26. Wins: 9. Losses: 17. Success rate: 35%.
+Honest P&L (next-bar fill + 0.01/share slippage): $37.90. At alert prices: $55.09.
+Average R: +0.05.
 A win is a sell above the buy. A couple of days is not proof of an edge.
 
-2026-11-12 AMD  buy $579.34 sell $582.52  $12.78  +0.44R  trailing stop at $582.52
 2026-11-13 COST  buy $1,106.28 sell $1,104.23  $-14.44  -0.47R  trend failed: close back under VWAP
 2026-11-13 KO  buy $99.00 sell $98.92  $-9.20  -0.29R  trend failed: close back under VWAP
 2026-11-16 TXN  buy $296.45 sell $295.69  $-12.60  -0.41R  trailing stop at $295.69
@@ -22,6 +21,5 @@ A win is a sell above the buy. A couple of days is not proof of an edge.
 2026-12-02 TSLA  buy $422.72 sell $421.87  $-13.49  -0.42R  trend failed: close back under VWAP
 2026-12-02 PFE  buy $28.85 sell $28.77  $-27.18  -0.82R  trend failed: close back under VWAP
 2026-12-03 TSLA  buy $425.05 sell $424.96  $-0.88  -0.03R  trend failed: close back under VWAP
+2026-12-03 AMD  buy $479.06 sell $487.40  $57.54  +1.83R  trailing stop at $487.40
 2026-12-03 TXN  buy $291.87 sell $293.90  $32.72  +1.03R  trailing stop at $293.90
-
-Still open: AMD from $479.06

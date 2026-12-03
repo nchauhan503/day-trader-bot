@@ -1,22 +1,12 @@
 {
   "date": "2026-12-03",
-  "positions": {
-    "AMD": {
-      "entry": 479.06,
-      "stop": 487.4,
-      "stop0": 474.67,
-      "risk0": 4.39,
-      "shares": 7,
-      "time": "7:45 AM PT",
-      "bar_end": "2026-12-03T10:45:00-05:00",
-      "entry_fill": 479.17
-    }
-  },
+  "positions": {},
   "alerted": [
     "BUY:TSLA",
     "BUY:AMD",
     "BUY:TXN",
     "SELL:TXN",
-    "SELL:TSLA"
+    "SELL:TSLA",
+    "SELL:AMD"
   ]
 }
