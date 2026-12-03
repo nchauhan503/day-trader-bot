@@ -9,7 +9,7 @@
       "shares": 16,
       "time": "7:45 AM PT",
       "bar_end": "2026-12-03T10:45:00-05:00",
-      "entry_fill": null
+      "entry_fill": 425.005
     },
     "AMD": {
       "entry": 479.06,
@@ -19,7 +19,7 @@
       "shares": 7,
       "time": "7:45 AM PT",
       "bar_end": "2026-12-03T10:45:00-05:00",
-      "entry_fill": null
+      "entry_fill": 479.17
     },
     "TXN": {
       "entry": 291.87,
@@ -29,7 +29,7 @@
       "shares": 16,
       "time": "7:45 AM PT",
       "bar_end": "2026-12-03T10:45:00-05:00",
-      "entry_fill": null
+      "entry_fill": 291.845
     }
   },
   "alerted": [
