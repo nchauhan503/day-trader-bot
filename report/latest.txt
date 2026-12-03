@@ -1,15 +1,15 @@
-Pre-market scan - Wed Dec 2, 5:00 AM PT
-Closes through 2026-12-01 | 1552 scanned | 390 setups
+Pre-market scan - Thu Dec 3, 5:00 AM PT
+Closes through 2026-12-02 | 1462 scanned | 369 setups
 
-Breakouts (161): TSLA $424.46, GOOGL $299.98, META $647.97
-Oversold (30): SNDK $94.39, WSM $199.72, CTVA $8.26
-Bull flags (11): INSM $170.89, VIK $101.03, BILL $62.10
-Reclaimed 20d (187): MU $731.58, AVGO $341.86, MRVL $153.67
-Bounce (24): MSTR $85.39, INTU $273.72, CRCL $49.52
+Breakouts (186): TSLA $424.59, PLTR $183.84, PANW $404.58
+Oversold (26): SNDK $94.39, NOW $90.04, WSM $192.01
+Bull flags (21): INSM $170.60, VIK $100.75, KYMR $178.23
+Reclaimed 20d (136): LLY $1,410.55, COST $1,090.29, TMO $702.50
+Bounce (14): HALO $95.70, EMBJ $19.79, CLMT $31.23
 
 News:
-- TSLA: Electric Vehicles Today - Battery Second-Life Market Powers Sustainability Growth
-- GOOGL: Why this CEO says communities are right to question data centers
-- SNDK: One S&P 500 Stock Dominated 2026 — And It's Not Sandisk Or Micron
+- TSLA: The Stock Market Has a New AI Threat It Can’t Ignore
+- PLTR: Cathie Wood’s ARK Invest Sells Fintech Stock That Is Up 21% This Quarter, Trims NVDA, CRWD...
+- SNDK: Nvidia stock leads chip sector lower ahead of Jensen Huang's testimony before Congress
 
 Free delayed data. Setups, not advice.
