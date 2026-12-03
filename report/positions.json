@@ -1,5 +1,40 @@
 {
   "date": "2026-12-03",
-  "positions": {},
-  "alerted": []
+  "positions": {
+    "TSLA": {
+      "entry": 425.05,
+      "stop": 422.99,
+      "stop0": 422.99,
+      "risk0": 2.06,
+      "shares": 16,
+      "time": "7:45 AM PT",
+      "bar_end": "2026-12-03T10:45:00-05:00",
+      "entry_fill": null
+    },
+    "AMD": {
+      "entry": 479.06,
+      "stop": 474.67,
+      "stop0": 474.67,
+      "risk0": 4.39,
+      "shares": 7,
+      "time": "7:45 AM PT",
+      "bar_end": "2026-12-03T10:45:00-05:00",
+      "entry_fill": null
+    },
+    "TXN": {
+      "entry": 291.87,
+      "stop": 289.86,
+      "stop0": 289.86,
+      "risk0": 2.01,
+      "shares": 16,
+      "time": "7:45 AM PT",
+      "bar_end": "2026-12-03T10:45:00-05:00",
+      "entry_fill": null
+    }
+  },
+  "alerted": [
+    "BUY:TSLA",
+    "BUY:AMD",
+    "BUY:TXN"
+  ]
 }

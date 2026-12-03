@@ -23,3 +23,5 @@ A win is a sell above the buy. A couple of days is not proof of an edge.
 2026-12-02 UNH  buy $357.71 sell $356.39  $-17.25  -0.60R  trend failed: close back under VWAP
 2026-12-02 TSLA  buy $422.72 sell $421.87  $-13.49  -0.42R  trend failed: close back under VWAP
 2026-12-02 PFE  buy $28.85 sell $28.77  $-27.18  -0.82R  trend failed: close back under VWAP
+
+Still open: TSLA from $425.05, AMD from $479.06, TXN from $291.87
