@@ -1,9 +1,8 @@
-Closed: 23. Wins: 7. Losses: 16. Success rate: 30%.
-Honest P&L (next-bar fill + 0.01/share slippage): $-51.48. At alert prices: $-34.33.
-Average R: -0.06.
+Closed: 24. Wins: 8. Losses: 16. Success rate: 33%.
+Honest P&L (next-bar fill + 0.01/share slippage): $-18.76. At alert prices: $-1.85.
+Average R: -0.02.
 A win is a sell above the buy. A couple of days is not proof of an edge.
 
-2026-11-12 INTC  buy $61.96 sell $61.72  $-13.00  -0.40R  trailing stop at $61.72
 2026-11-12 GOOGL  buy $297.29 sell $298.04  $20.44  +0.61R  trailing stop at $298.04
 2026-11-12 AMD  buy $579.34 sell $582.52  $12.78  +0.44R  trailing stop at $582.52
 2026-11-13 COST  buy $1,106.28 sell $1,104.23  $-14.44  -0.47R  trend failed: close back under VWAP
@@ -23,5 +22,6 @@ A win is a sell above the buy. A couple of days is not proof of an edge.
 2026-12-02 UNH  buy $357.71 sell $356.39  $-17.25  -0.60R  trend failed: close back under VWAP
 2026-12-02 TSLA  buy $422.72 sell $421.87  $-13.49  -0.42R  trend failed: close back under VWAP
 2026-12-02 PFE  buy $28.85 sell $28.77  $-27.18  -0.82R  trend failed: close back under VWAP
+2026-12-03 TXN  buy $291.87 sell $293.90  $32.72  +1.03R  trailing stop at $293.90
 
-Still open: TSLA from $425.05, AMD from $479.06, TXN from $291.87
+Still open: TSLA from $425.05, AMD from $479.06
