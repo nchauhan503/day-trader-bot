@@ -23,3 +23,5 @@ A win is a sell above the buy. A couple of days is not proof of an edge.
 2026-12-03 TSLA  buy $425.05 sell $424.96  $-0.88  -0.03R  trend failed: close back under VWAP
 2026-12-03 AMD  buy $479.06 sell $487.40  $57.54  +1.83R  trailing stop at $487.40
 2026-12-03 TXN  buy $291.87 sell $293.90  $32.72  +1.03R  trailing stop at $293.90
+
+Still open: COST from $1,113.54

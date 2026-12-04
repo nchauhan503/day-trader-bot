@@ -1,5 +1,18 @@
 {
   "date": "2026-12-04",
-  "positions": {},
-  "alerted": []
+  "positions": {
+    "COST": {
+      "entry": 1113.54,
+      "stop": 1111.15,
+      "stop0": 1111.15,
+      "risk0": 2.39,
+      "shares": 13,
+      "time": "7:55 AM PT",
+      "bar_end": "2026-12-04T10:55:00-05:00",
+      "entry_fill": null
+    }
+  },
+  "alerted": [
+    "BUY:COST"
+  ]
 }
