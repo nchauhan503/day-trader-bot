@@ -1,20 +1,10 @@
 {
   "date": "2026-12-04",
-  "positions": {
-    "XOM": {
-      "entry": 162.17,
-      "stop": 162.19,
-      "stop0": 161.84,
-      "risk0": 0.33,
-      "shares": 101,
-      "time": "8:30 AM PT",
-      "bar_end": "2026-12-04T11:30:00-05:00",
-      "entry_fill": 162.19
-    }
-  },
+  "positions": {},
   "alerted": [
     "BUY:COST",
     "SELL:COST",
-    "BUY:XOM"
+    "BUY:XOM",
+    "SELL:XOM"
   ]
 }

@@ -1,9 +1,8 @@
-Closed: 27. Wins: 9. Losses: 18. Success rate: 33%.
-Honest P&L (next-bar fill + 0.01/share slippage): $11.38. At alert prices: $31.17.
+Closed: 28. Wins: 9. Losses: 19. Success rate: 32%.
+Honest P&L (next-bar fill + 0.01/share slippage): $10.37. At alert prices: $33.19.
 Average R: +0.02.
 A win is a sell above the buy. A couple of days is not proof of an edge.
 
-2026-11-13 KO  buy $99.00 sell $98.92  $-9.20  -0.29R  trend failed: close back under VWAP
 2026-11-16 TXN  buy $296.45 sell $295.69  $-12.60  -0.41R  trailing stop at $295.69
 2026-11-17 KO  buy $99.51 sell $99.23  $-35.40  -1.03R  stop at $99.23
 2026-11-19 WMT  buy $125.54 sell $124.85  $-34.08  -1.01R  stop at $124.85
@@ -23,5 +22,4 @@ A win is a sell above the buy. A couple of days is not proof of an edge.
 2026-12-03 AMD  buy $479.06 sell $487.40  $57.54  +1.83R  trailing stop at $487.40
 2026-12-03 TXN  buy $291.87 sell $293.90  $32.72  +1.03R  trailing stop at $293.90
 2026-12-04 COST  buy $1,113.54 sell $1,111.70  $-26.52  -0.79R  trend failed: close back under VWAP
-
-Still open: XOM from $162.17
+2026-12-04 XOM  buy $162.17 sell $162.19  $-1.01  -0.03R  trailing stop at $162.19

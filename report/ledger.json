@@ -522,11 +522,13 @@
     "bought_at": "8:30 AM PT",
     "bar_end": "2026-12-04T11:30:00-05:00",
     "entry_fill": 162.19,
-    "exit_fill": null,
-    "pnl_alert": null,
-    "exit": null,
-    "pnl": null,
-    "r": null,
-    "reason": null
+    "exit_fill": 162.18,
+    "pnl_alert": 2.02,
+    "exit": 162.19,
+    "pnl": -1.01,
+    "r": -0.03,
+    "reason": "trailing stop at $162.19",
+    "sold_at": "9:20 AM PT",
+    "win": false
   }
 ]
