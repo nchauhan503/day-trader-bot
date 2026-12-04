@@ -1,0 +1,15 @@
+Pre-market scan - Fri Dec 4, 5:00 AM PT
+Closes through 2026-12-03 | 1473 scanned | 371 setups
+
+Breakouts (216): TSLA $424.76, PANW $461.91, INTC $63.06
+Oversold (46): MSTR $70.96, NOW $87.75, CRCL $45.61
+Bull flags (16): INSM $170.50, VIK $102.60, PDD $85.33
+Reclaimed 20d (95): SNDK $101.12, AMD $490.43, TSM $376.05
+Bounce (14): WSM $192.95, CTVA $8.29, NTNX $47.58
+
+News:
+- TSLA: Morgan Stanley upgrades Ford, Visteon and Rivian in 2027 auto outlook
+- PANW: Dow Jones Futures Rise But Techs Tumble As OpenAI News Hit Anthropic, Nvidia, Other AI Sto...
+- MSTR: Elon Musk Says There’s 'No Immediate Risk’ From Quantum Threat: Michael Saylor Calls It 'G...
+
+Free delayed data. Setups, not advice.
