@@ -502,7 +502,7 @@
     "shares": 13,
     "bought_at": "7:55 AM PT",
     "bar_end": "2026-12-04T10:55:00-05:00",
-    "entry_fill": null,
+    "entry_fill": 1113.73,
     "exit_fill": null,
     "pnl_alert": null,
     "exit": null,
