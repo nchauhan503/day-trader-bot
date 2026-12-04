@@ -23,3 +23,5 @@ A win is a sell above the buy. A couple of days is not proof of an edge.
 2026-12-03 AMD  buy $479.06 sell $487.40  $57.54  +1.83R  trailing stop at $487.40
 2026-12-03 TXN  buy $291.87 sell $293.90  $32.72  +1.03R  trailing stop at $293.90
 2026-12-04 COST  buy $1,113.54 sell $1,111.70  $-26.52  -0.79R  trend failed: close back under VWAP
+
+Still open: XOM from $162.17

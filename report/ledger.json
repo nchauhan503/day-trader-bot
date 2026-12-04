@@ -511,5 +511,22 @@
     "reason": "trend failed: close back under VWAP",
     "sold_at": "8:10 AM PT",
     "win": false
+  },
+  {
+    "date": "2026-12-04",
+    "symbol": "XOM",
+    "entry": 162.17,
+    "stop": 161.84,
+    "target": null,
+    "shares": 101,
+    "bought_at": "8:30 AM PT",
+    "bar_end": "2026-12-04T11:30:00-05:00",
+    "entry_fill": null,
+    "exit_fill": null,
+    "pnl_alert": null,
+    "exit": null,
+    "pnl": null,
+    "r": null,
+    "reason": null
   }
 ]
