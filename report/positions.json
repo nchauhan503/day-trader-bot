@@ -1,10 +1,5 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-07",
   "positions": {},
-  "alerted": [
-    "BUY:COST",
-    "SELL:COST",
-    "BUY:XOM",
-    "SELL:XOM"
-  ]
+  "alerted": []
 }
