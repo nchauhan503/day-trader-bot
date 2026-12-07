@@ -1,18 +1,8 @@
 {
   "date": "2026-12-07",
-  "positions": {
-    "AMD": {
-      "entry": 429.42,
-      "stop": 425.27,
-      "stop0": 425.27,
-      "risk0": 4.15,
-      "shares": 8,
-      "time": "7:45 AM PT",
-      "bar_end": "2026-12-07T10:45:00-05:00",
-      "entry_fill": 429.19
-    }
-  },
+  "positions": {},
   "alerted": [
-    "BUY:AMD"
+    "BUY:AMD",
+    "SELL:AMD"
   ]
 }
