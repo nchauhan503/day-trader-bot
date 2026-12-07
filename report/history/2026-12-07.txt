@@ -1,0 +1,15 @@
+Pre-market scan - Mon Dec 7, 5:00 AM PT
+Closes through 2026-12-04 | 1377 scanned | 342 setups
+
+Breakouts (184): PANW $466.61, CSCO $109.46, NET $384.01
+Oversold (47): MSFT $450.00, MSTR $64.40, CRM $180.23
+Bull flags (36): INSM $170.50, AXON $367.14, PCG $14.57
+Reclaimed 20d (80): LLY $1,424.07, BRK.B $581.95, TJX $138.83
+Bounce (15): VSXY $75.92, WSM $193.32, HRL $20.30
+
+News:
+- PANW: BE Stock Dips After Outperforming PANW, CRWD, SNDK, MU Last Week — Morningstar Sees 52% Do...
+- CSCO: Ciena Stock Ahead of Q4 Earnings: Should You Buy, Hold or Sell?
+- MSFT: 23/5 trading's first night: Nvidia's overnight traders won back nearly $80 billion
+
+Free delayed data. Setups, not advice.
