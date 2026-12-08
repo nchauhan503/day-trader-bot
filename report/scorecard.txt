@@ -1,9 +1,8 @@
-Closed: 29. Wins: 9. Losses: 20. Success rate: 31%.
-Honest P&L (next-bar fill + 0.01/share slippage): $-11.47. At alert prices: $9.59.
-Average R: -0.01.
+Closed: 30. Wins: 9. Losses: 21. Success rate: 30%.
+Honest P&L (next-bar fill + 0.01/share slippage): $-40.70. At alert prices: $-15.69.
+Average R: -0.03.
 A win is a sell above the buy. A couple of days is not proof of an edge.
 
-2026-11-17 KO  buy $99.51 sell $99.23  $-35.40  -1.03R  stop at $99.23
 2026-11-19 WMT  buy $125.54 sell $124.85  $-34.08  -1.01R  stop at $124.85
 2026-11-24 WMT  buy $131.90 sell $131.82  $-9.36  -0.26R  trend failed: close back under VWAP
 2026-11-24 DIS  buy $121.41 sell $121.52  $6.96  +0.20R  trailing stop at $121.52
@@ -23,5 +22,4 @@ A win is a sell above the buy. A couple of days is not proof of an edge.
 2026-12-04 COST  buy $1,113.54 sell $1,111.70  $-26.52  -0.79R  trend failed: close back under VWAP
 2026-12-04 XOM  buy $162.17 sell $162.19  $-1.01  -0.03R  trailing stop at $162.19
 2026-12-07 AMD  buy $429.42 sell $426.47  $-21.84  -0.70R  trend failed: close back under VWAP
-
-Still open: KO from $96.40
+2026-12-08 KO  buy $96.40 sell $96.24  $-29.23  -0.82R  trend failed: close back under VWAP

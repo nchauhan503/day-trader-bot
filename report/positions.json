@@ -1,18 +1,8 @@
 {
   "date": "2026-12-08",
-  "positions": {
-    "KO": {
-      "entry": 96.4,
-      "stop": 96.19,
-      "stop0": 96.19,
-      "risk0": 0.21,
-      "shares": 158,
-      "time": "7:45 AM PT",
-      "bar_end": "2026-12-08T10:45:00-05:00",
-      "entry_fill": 96.415
-    }
-  },
+  "positions": {},
   "alerted": [
-    "BUY:KO"
+    "BUY:KO",
+    "SELL:KO"
   ]
 }
