@@ -1,0 +1,15 @@
+Pre-market scan - Tue Dec 8, 5:00 AM PT
+Closes through 2026-12-07 | 1418 scanned | 230 setups
+
+Breakouts (101): META $650.60, CSCO $110.64, MOD $189.06
+Oversold (56): MSTR $65.07, NOW $83.49, CRM $180.21
+Bull flags (27): INSM $170.51, BILL $61.59, ROIV $45.93
+Reclaimed 20d (42): GOOG $283.98, CMCSA $25.16, ABNB $184.18
+Bounce (13): MSFT $458.57, MSTR $65.07, COIN $98.55
+
+News:
+- META: Meta Adds a Scam Alert to WhatsApp. Here’s What Matters for Investors
+- CSCO: Every Office Wi-Fi Runs on Cisco—Now Shares Are Surging
+- MSTR: Coinbase Has $22B in USDC While Strategy Bleeds Leverage—Balance-Sheet Durability Wins the...
+
+Free delayed data. Setups, not advice.
