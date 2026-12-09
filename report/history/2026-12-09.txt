@@ -1,0 +1,15 @@
+Pre-market scan - Wed Dec 9, 5:00 AM PT
+Closes through 2026-12-08 | 1378 scanned | 310 setups
+
+Breakouts (133): META $660.62, APP $433.38, PANW $471.11
+Oversold (55): MSTR $64.40, COF $176.17, ROST $194.67
+Bull flags (37): PLTR $184.42, DIS $133.07, MRNA $256.68
+Reclaimed 20d (81): AAPL $354.05, AMZN $259.43, APP $433.38
+Bounce (34): NOW $86.17, CRM $183.38, CRCL $46.42
+
+News:
+- META: Microsoft's new workplace reality: Give 1,000% or take a buyout
+- APP: Should AppLovin Stock's Jump Change Your View?
+- MSTR: Strategy (MSTR) Stock May Be Undervalued As Quantum Security Fears Bite
+
+Free delayed data. Setups, not advice.

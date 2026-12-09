@@ -1,15 +1,15 @@
-Pre-market scan - Tue Dec 8, 5:00 AM PT
-Closes through 2026-12-07 | 1418 scanned | 230 setups
+Pre-market scan - Wed Dec 9, 5:00 AM PT
+Closes through 2026-12-08 | 1378 scanned | 310 setups
 
-Breakouts (101): META $650.60, CSCO $110.64, MOD $189.06
-Oversold (56): MSTR $65.07, NOW $83.49, CRM $180.21
-Bull flags (27): INSM $170.51, BILL $61.59, ROIV $45.93
-Reclaimed 20d (42): GOOG $283.98, CMCSA $25.16, ABNB $184.18
-Bounce (13): MSFT $458.57, MSTR $65.07, COIN $98.55
+Breakouts (133): META $660.62, APP $433.38, PANW $471.11
+Oversold (55): MSTR $64.40, COF $176.17, ROST $194.67
+Bull flags (37): PLTR $184.42, DIS $133.07, MRNA $256.68
+Reclaimed 20d (81): AAPL $354.05, AMZN $259.43, APP $433.38
+Bounce (34): NOW $86.17, CRM $183.38, CRCL $46.42
 
 News:
-- META: Meta Adds a Scam Alert to WhatsApp. Here’s What Matters for Investors
-- CSCO: Every Office Wi-Fi Runs on Cisco—Now Shares Are Surging
-- MSTR: Coinbase Has $22B in USDC While Strategy Bleeds Leverage—Balance-Sheet Durability Wins the...
+- META: Microsoft's new workplace reality: Give 1,000% or take a buyout
+- APP: Should AppLovin Stock's Jump Change Your View?
+- MSTR: Strategy (MSTR) Stock May Be Undervalued As Quantum Security Fears Bite
 
 Free delayed data. Setups, not advice.
