@@ -2713,5 +2713,159 @@
     "pct": -0.005135,
     "why": "stop",
     "spy_up": false
+  },
+  {
+    "strategy": "VWAP",
+    "date": "2026-12-09",
+    "symbol": "AMT",
+    "fill": 187.775,
+    "exit": 188.1942,
+    "r": 0.9767,
+    "pct": 0.002232,
+    "why": "target",
+    "spy_up": false
+  },
+  {
+    "strategy": "VWAP",
+    "date": "2026-12-09",
+    "symbol": "BKNG",
+    "fill": 155.04,
+    "exit": 154.4921,
+    "r": -1.0186,
+    "pct": -0.003534,
+    "why": "stop",
+    "spy_up": false
+  },
+  {
+    "strategy": "VWAP",
+    "date": "2026-12-09",
+    "symbol": "CSCO",
+    "fill": 118.895,
+    "exit": 119.433,
+    "r": 0.9818,
+    "pct": 0.004525,
+    "why": "target",
+    "spy_up": false
+  },
+  {
+    "strategy": "VWAP",
+    "date": "2026-12-09",
+    "symbol": "GD",
+    "fill": 378.81,
+    "exit": 377.898,
+    "r": -1.0111,
+    "pct": -0.002407,
+    "why": "stop",
+    "spy_up": false
+  },
+  {
+    "strategy": "VWAP",
+    "date": "2026-12-09",
+    "symbol": "MA",
+    "fill": 679.19,
+    "exit": 678.41,
+    "r": -0.4298,
+    "pct": -0.001148,
+    "why": "time",
+    "spy_up": false
+  },
+  {
+    "strategy": "VWAP",
+    "date": "2026-12-09",
+    "symbol": "MMM",
+    "fill": 192.8,
+    "exit": 192.2767,
+    "r": -1.0195,
+    "pct": -0.002714,
+    "why": "stop",
+    "spy_up": false
+  },
+  {
+    "strategy": "VWAP",
+    "date": "2026-12-09",
+    "symbol": "PLTR",
+    "fill": 187.42,
+    "exit": 186.158,
+    "r": -1.008,
+    "pct": -0.006733,
+    "why": "stop",
+    "spy_up": false
+  },
+  {
+    "strategy": "VWAP",
+    "date": "2026-12-09",
+    "symbol": "V",
+    "fill": 439.76,
+    "exit": 439.07,
+    "r": -0.6231,
+    "pct": -0.001569,
+    "why": "time",
+    "spy_up": false
+  },
+  {
+    "strategy": "S1",
+    "date": "2026-12-09",
+    "symbol": "AMT",
+    "fill": 188.375,
+    "exit": 188.255,
+    "r": -0.0854,
+    "pct": -0.000637,
+    "why": "time",
+    "spy_up": false
+  },
+  {
+    "strategy": "S1",
+    "date": "2026-12-09",
+    "symbol": "GILD",
+    "fill": 172.3,
+    "exit": 171.59,
+    "r": -0.5053,
+    "pct": -0.004121,
+    "why": "time",
+    "spy_up": false
+  },
+  {
+    "strategy": "S1",
+    "date": "2026-12-09",
+    "symbol": "GS",
+    "fill": 818.0279,
+    "exit": 815.43,
+    "r": -0.2819,
+    "pct": -0.003176,
+    "why": "time",
+    "spy_up": false
+  },
+  {
+    "strategy": "S1",
+    "date": "2026-12-09",
+    "symbol": "HON",
+    "fill": 235.42,
+    "exit": 233.605,
+    "r": -1.0055,
+    "pct": -0.00771,
+    "why": "stop",
+    "spy_up": false
+  },
+  {
+    "strategy": "S1",
+    "date": "2026-12-09",
+    "symbol": "KHC",
+    "fill": 25.385,
+    "exit": 25.235,
+    "r": -1.0714,
+    "pct": -0.005909,
+    "why": "stop",
+    "spy_up": false
+  },
+  {
+    "strategy": "S1",
+    "date": "2026-12-09",
+    "symbol": "LOW",
+    "fill": 233.365,
+    "exit": 234.0075,
+    "r": 0.5058,
+    "pct": 0.002753,
+    "why": "time",
+    "spy_up": false
   }
 ]
