@@ -1,15 +1,15 @@
-Pre-market scan - Wed Dec 9, 5:00 AM PT
-Closes through 2026-12-08 | 1378 scanned | 310 setups
+Pre-market scan - Thu Dec 10, 5:00 AM PT
+Closes through 2026-12-09 | 1475 scanned | 376 setups
 
-Breakouts (133): META $660.62, APP $433.38, PANW $471.11
-Oversold (55): MSTR $64.40, COF $176.17, ROST $194.67
-Bull flags (37): PLTR $184.42, DIS $133.07, MRNA $256.68
-Reclaimed 20d (81): AAPL $354.05, AMZN $259.43, APP $433.38
-Bounce (34): NOW $86.17, CRM $183.38, CRCL $46.42
+Breakouts (114): MOD $251.00, CSCO $120.57, PLTR $188.41
+Oversold (56): BAC $46.44, CRM $174.77, NOW $83.98
+Bull flags (57): PANW $455.87, MRNA $250.36, DIS $133.17
+Reclaimed 20d (146): MU $739.08, SPCX $137.98, MRVL $153.88
+Bounce (21): MSTR $70.10, BMNR $12.50, ROST $194.99
 
 News:
-- META: Microsoft's new workplace reality: Give 1,000% or take a buyout
-- APP: Should AppLovin Stock's Jump Change Your View?
-- MSTR: Strategy (MSTR) Stock May Be Undervalued As Quantum Security Fears Bite
+- MOD: Modexus Solutions And 2 Other Top Growth Stocks To Watch
+- CSCO: Best Income Stocks to Buy for December 10th
+- BAC: SunCar Technology Reports Nine-Month 2026 Financial Results
 
 Free delayed data. Setups, not advice.
