@@ -2867,5 +2867,16 @@
     "pct": 0.002753,
     "why": "time",
     "spy_up": false
+  },
+  {
+    "strategy": "S1",
+    "date": "2026-12-10",
+    "symbol": "T",
+    "fill": 22.395,
+    "exit": 22.185,
+    "r": -1.05,
+    "pct": -0.009377,
+    "why": "stop",
+    "spy_up": false
   }
 ]
