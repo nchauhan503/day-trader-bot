@@ -10,9 +10,20 @@
       "time": "7:45 AM PT",
       "bar_end": "2026-12-11T10:45:00-05:00",
       "entry_fill": 133.643
+    },
+    "META": {
+      "entry": 679.49,
+      "stop": 675.19,
+      "stop0": 675.19,
+      "risk0": 4.3,
+      "shares": 7,
+      "time": "8:00 AM PT",
+      "bar_end": "2026-12-11T11:00:00-05:00",
+      "entry_fill": null
     }
   },
   "alerted": [
-    "BUY:DIS"
+    "BUY:DIS",
+    "BUY:META"
   ]
 }

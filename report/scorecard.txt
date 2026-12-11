@@ -24,4 +24,4 @@ A win is a sell above the buy. A couple of days is not proof of an edge.
 2026-12-07 AMD  buy $429.42 sell $426.47  $-21.84  -0.70R  trend failed: close back under VWAP
 2026-12-08 KO  buy $96.40 sell $96.24  $-29.23  -0.82R  trend failed: close back under VWAP
 
-Still open: DIS from $133.65
+Still open: DIS from $133.65, META from $679.49
