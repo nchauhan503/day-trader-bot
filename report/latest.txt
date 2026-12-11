@@ -1,15 +1,15 @@
-Pre-market scan - Thu Dec 10, 5:00 AM PT
-Closes through 2026-12-09 | 1475 scanned | 376 setups
+Pre-market scan - Fri Dec 11, 5:00 AM PT
+Closes through 2026-12-10 | 1462 scanned | 189 setups
 
-Breakouts (114): MOD $251.00, CSCO $120.57, PLTR $188.41
-Oversold (56): BAC $46.44, CRM $174.77, NOW $83.98
-Bull flags (57): PANW $455.87, MRNA $250.36, DIS $133.17
-Reclaimed 20d (146): MU $739.08, SPCX $137.98, MRVL $153.88
-Bounce (21): MSTR $70.10, BMNR $12.50, ROST $194.99
+Breakouts (32): APP $438.37, MOD $253.00, VKTX $40.39
+Oversold (103): BAC $45.32, MSTR $64.33, CRM $169.42
+Bull flags (36): HUM $425.25, INSM $170.40, RKT $14.87
+Reclaimed 20d (19): CPRT $31.95, PL $12.36, GKOS $254.74
+Bounce (4): OXM $22.99, CVI $28.77, GSBD $7.04
 
 News:
+- APP: These are JPMorgan’s top internet picks for 2027
 - MOD: Modexus Solutions And 2 Other Top Growth Stocks To Watch
-- CSCO: Best Income Stocks to Buy for December 10th
-- BAC: SunCar Technology Reports Nine-Month 2026 Financial Results
+- BAC: Exxon vs. Bank of America: Which Dividend Stock Pays You More in 10 Years?
 
 Free delayed data. Setups, not advice.
