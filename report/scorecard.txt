@@ -23,3 +23,5 @@ A win is a sell above the buy. A couple of days is not proof of an edge.
 2026-12-04 XOM  buy $162.17 sell $162.19  $-1.01  -0.03R  trailing stop at $162.19
 2026-12-07 AMD  buy $429.42 sell $426.47  $-21.84  -0.70R  trend failed: close back under VWAP
 2026-12-08 KO  buy $96.40 sell $96.24  $-29.23  -0.82R  trend failed: close back under VWAP
+
+Still open: DIS from $133.65
