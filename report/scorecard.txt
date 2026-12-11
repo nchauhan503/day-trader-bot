@@ -1,9 +1,8 @@
-Closed: 30. Wins: 9. Losses: 21. Success rate: 30%.
-Honest P&L (next-bar fill + 0.01/share slippage): $-40.70. At alert prices: $-15.69.
-Average R: -0.03.
+Closed: 31. Wins: 9. Losses: 22. Success rate: 29%.
+Honest P&L (next-bar fill + 0.01/share slippage): $-74.15. At alert prices: $-48.90.
+Average R: -0.07.
 A win is a sell above the buy. A couple of days is not proof of an edge.
 
-2026-11-19 WMT  buy $125.54 sell $124.85  $-34.08  -1.01R  stop at $124.85
 2026-11-24 WMT  buy $131.90 sell $131.82  $-9.36  -0.26R  trend failed: close back under VWAP
 2026-11-24 DIS  buy $121.41 sell $121.52  $6.96  +0.20R  trailing stop at $121.52
 2026-11-27 AAPL  buy $359.18 sell $358.20  $-34.68  -1.01R  stop at $358.20
@@ -23,5 +22,6 @@ A win is a sell above the buy. A couple of days is not proof of an edge.
 2026-12-04 XOM  buy $162.17 sell $162.19  $-1.01  -0.03R  trailing stop at $162.19
 2026-12-07 AMD  buy $429.42 sell $426.47  $-21.84  -0.70R  trend failed: close back under VWAP
 2026-12-08 KO  buy $96.40 sell $96.24  $-29.23  -0.82R  trend failed: close back under VWAP
+2026-12-11 DIS  buy $133.65 sell $133.24  $-33.45  -1.02R  stop at $133.24
 
-Still open: DIS from $133.65, META from $679.49
+Still open: META from $679.49
