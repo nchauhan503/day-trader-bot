@@ -3461,5 +3461,16 @@
     "pct": -0.005867,
     "why": "stop",
     "spy_up": false
+  },
+  {
+    "strategy": "S1",
+    "date": "2026-12-15",
+    "symbol": "CHTR",
+    "fill": 174.7,
+    "exit": 173.5175,
+    "r": -1.0085,
+    "pct": -0.006769,
+    "why": "stop",
+    "spy_up": false
   }
 ]
