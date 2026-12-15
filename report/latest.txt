@@ -1,15 +1,15 @@
-Pre-market scan - Mon Dec 14, 5:00 AM PT
-Closes through 2026-12-11 | 1737 scanned | 463 setups
+Pre-market scan - Tue Dec 15, 5:00 AM PT
+Closes through 2026-12-14 | 1505 scanned | 364 setups
 
-Breakouts (82): SPCX $144.76, META $687.34, SHOP $161.28
-Oversold (171): NOW $75.55, JPM $302.90, BAC $45.33
-Bull flags (82): AMGN $472.32, INSM $170.09, HUM $414.77
-Reclaimed 20d (132): AVGO $350.80, NFLX $61.89, MRVL $148.86
-Bounce (30): BAC $45.33, LPLA $252.71, EBAY $105.62
+Breakouts (69): SPCX $146.95, SHOP $164.23, LSCC $153.72
+Oversold (156): MSFT $428.19, JPM $294.09, BA $151.17
+Bull flags (72): CSCO $119.01, APP $431.93, DIS $132.21
+Reclaimed 20d (60): STX $525.71, TJX $138.39, DDOG $176.00
+Bounce (36): NOW $77.99, HBAN $12.83, ROST $192.96
 
 News:
-- SPCX: Tesla and SpaceX Couldn't Agree on a Price. Here's What That Says About Each Stock's Valua...
-- META: This Group Will Pay For AI Profits In 2027. It Owns 88% Of Stocks
-- NOW: ServiceNow’s 50% Six Month Drawdown: This Bank Says 145% Gains Materialize Over The Next 1...
+- SPCX: ‘Hundred-year flood’: Tim Cook said he has never seen a price shock like this — Elon Musk ...
+- SHOP: Cathie Wood’s ARK Invest Trims NVDA Stock For Second Week, Doubles Down On This Gene-Editi...
+- MSFT: Salesforce Has 41 Buy Ratings and Only One Sell. Is the Selloff Overdone?
 
 Free delayed data. Setups, not advice.

@@ -1,0 +1,15 @@
+Pre-market scan - Tue Dec 15, 5:00 AM PT
+Closes through 2026-12-14 | 1505 scanned | 364 setups
+
+Breakouts (69): SPCX $146.95, SHOP $164.23, LSCC $153.72
+Oversold (156): MSFT $428.19, JPM $294.09, BA $151.17
+Bull flags (72): CSCO $119.01, APP $431.93, DIS $132.21
+Reclaimed 20d (60): STX $525.71, TJX $138.39, DDOG $176.00
+Bounce (36): NOW $77.99, HBAN $12.83, ROST $192.96
+
+News:
+- SPCX: ‘Hundred-year flood’: Tim Cook said he has never seen a price shock like this — Elon Musk ...
+- SHOP: Cathie Wood’s ARK Invest Trims NVDA Stock For Second Week, Doubles Down On This Gene-Editi...
+- MSFT: Salesforce Has 41 Buy Ratings and Only One Sell. Is the Selloff Overdone?
+
+Free delayed data. Setups, not advice.
