@@ -1,0 +1,15 @@
+Pre-market scan - Wed Dec 16, 5:00 AM PT
+Closes through 2026-12-14 | 1532 scanned | 375 setups
+
+Breakouts (61): SPCX $146.95, RYTM $127.75, SHOP $164.23
+Oversold (170): MSFT $428.19, JPM $294.09, BAC $44.26
+Bull flags (80): CSCO $119.01, APP $431.93, DIS $132.21
+Reclaimed 20d (57): STX $525.71, TJX $138.39, DDOG $176.00
+Bounce (37): NOW $77.99, ROST $192.96, HBAN $12.83
+
+News:
+- SPCX: Dow Jones Futures Rise, Techs Signal Strong Open Again. Anthropic, Nvidia, Cloudflare Are ...
+- RYTM: AstraZeneca Scoops Up Rhythm, Landing Rare Obesity Drug For $11.2 Billion
+- MSFT: Apple Has 6 Sell Ratings, More Than Any Other Big Tech Stock on Our List. Here’s Why Some ...
+
+Free delayed data. Setups, not advice.
