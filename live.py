@@ -21,6 +21,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent
+INTRADAY_ALERTS = False
 PT = ZoneInfo("America/Los_Angeles")
 REPORT = ROOT / "report" / "latest.txt"
 HISTORY = ROOT / "report" / "history"
@@ -94,7 +95,12 @@ def main():
     # GitHub run only has what the previous run committed.
     restore_local(SAVED_WATCHLIST, LOCAL_WATCHLIST)
     publish_local(LOCAL_WATCHLIST, SAVED_WATCHLIST)
-    sh([sys.executable, str(ROOT / "signals.py"), "--once"])
+    # Paused 2026-12-15: the intraday rule lost money over 32 live trades and
+    # shows no edge in forward logs. Set to True to resume alerts.
+    if INTRADAY_ALERTS:
+        sh([sys.executable, str(ROOT / "signals.py"), "--once"])
+    else:
+        print("intraday alerts paused (INTRADAY_ALERTS = False)")
     # After the close, once a day: log what the forward-test rule would have
     # traded. Nothing is alerted. A failure here must never block the alerts
     # above, so it is isolated.
@@ -104,6 +110,12 @@ def main():
             forward.log_day(now.strftime("%Y-%m-%d"))
         except Exception as exc:
             print("forward log skipped: %s" % exc, file=sys.stderr)
+        try:
+            import swing
+            swing.forward(now.strftime("%Y-%m-%d"))
+            swing.score()
+        except Exception as exc:
+            print("swing log skipped: %s" % exc, file=sys.stderr)
     return 0
 
 

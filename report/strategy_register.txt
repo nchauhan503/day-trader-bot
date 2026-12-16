@@ -55,6 +55,35 @@ Forward test for S1 (registered 2026-11-27, before the first S1 forward row)
   reported alongside any result.
 
 ----------------------------------------------------------------------------
+S2  pead_daily   (registered 2026-12-15, before any run)
+
+Why: post-earnings drift is documented over days to weeks, not minutes, so
+a 15-minute entry delay does not change it. Academic results say it survives
+costs only in larger, liquid names, so the universe is the S&P 100 list.
+
+  Universe   fund_pit.UNIVERSE names with daily closes and SEC EPS data
+  Event      a 10-Q or 10-K filed within the last 5 sessions (day t)
+  Filter     diluted EPS up year over year as of day t (fund_pit.yoy_growth > 0)
+             AND the close on t above the 20-session average close
+  Entry      close of t+1 (the next day's price, a 15-minute-delay-proof proxy)
+  Exit       close of t+11 (10 sessions after entry)
+  Cost       10 basis points round trip
+  Benchmark  SPY over the same 10 sessions. The result is the excess return.
+  One position per name at a time.
+
+  Score      excess return after costs, per trade, and per session
+  PASS (on forward sessions only) if ALL hold:
+    1. mean excess return > 0 after costs
+    2. t >= 2 computed on distinct dates (one observation per date, not per trade)
+    3. mean excess return > 0 in each half of the forward sessions
+  Otherwise REJECT.
+
+Data status: daily closes cover one year, and EPS filings are the point-in-time
+copies in data/fund. The historical run below is a first look, not a clean
+test. It is only a reason to log the rule forward. The forward log starts
+2026-12-16.
+
+----------------------------------------------------------------------------
 Reference, not a new strategy: the live rule (lab_fund.py, baseline), 2-hour
 hold with the 1 ATR stop and 1R target. Already tested; kept for comparison.
 
