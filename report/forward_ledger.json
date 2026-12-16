@@ -3472,5 +3472,115 @@
     "pct": -0.006769,
     "why": "stop",
     "spy_up": false
+  },
+  {
+    "strategy": "VWAP",
+    "date": "2026-12-16",
+    "symbol": "AMT",
+    "fill": 193.55,
+    "exit": 194.2065,
+    "r": 0.985,
+    "pct": 0.003392,
+    "why": "target",
+    "spy_up": false
+  },
+  {
+    "strategy": "VWAP",
+    "date": "2026-12-16",
+    "symbol": "MDT",
+    "fill": 94.365,
+    "exit": 94.7011,
+    "r": 0.9711,
+    "pct": 0.003562,
+    "why": "target",
+    "spy_up": false
+  },
+  {
+    "strategy": "VWAP",
+    "date": "2026-12-16",
+    "symbol": "PEP",
+    "fill": 135.84,
+    "exit": 136.2714,
+    "r": 0.9773,
+    "pct": 0.003176,
+    "why": "target",
+    "spy_up": false
+  },
+  {
+    "strategy": "S1",
+    "date": "2026-12-16",
+    "symbol": "GM",
+    "fill": 82.91,
+    "exit": 81.985,
+    "r": -1.0109,
+    "pct": -0.011157,
+    "why": "stop",
+    "spy_up": false
+  },
+  {
+    "strategy": "S1",
+    "date": "2026-12-16",
+    "symbol": "IBM",
+    "fill": 268.44,
+    "exit": 267.72,
+    "r": -0.4989,
+    "pct": -0.002682,
+    "why": "time",
+    "spy_up": false
+  },
+  {
+    "strategy": "S1",
+    "date": "2026-12-16",
+    "symbol": "JNJ",
+    "fill": 254.4001,
+    "exit": 254.07,
+    "r": -0.262,
+    "pct": -0.001298,
+    "why": "time",
+    "spy_up": false
+  },
+  {
+    "strategy": "S1",
+    "date": "2026-12-16",
+    "symbol": "MA",
+    "fill": 642.11,
+    "exit": 646.48,
+    "r": 1.0139,
+    "pct": 0.006806,
+    "why": "time",
+    "spy_up": false
+  },
+  {
+    "strategy": "S1",
+    "date": "2026-12-16",
+    "symbol": "META",
+    "fill": 669.38,
+    "exit": 666.2501,
+    "r": -0.4187,
+    "pct": -0.004676,
+    "why": "time",
+    "spy_up": false
+  },
+  {
+    "strategy": "S1",
+    "date": "2026-12-16",
+    "symbol": "NEE",
+    "fill": 79.325,
+    "exit": 79.6862,
+    "r": 1.4596,
+    "pct": 0.004554,
+    "why": "target",
+    "spy_up": false
+  },
+  {
+    "strategy": "S1",
+    "date": "2026-12-16",
+    "symbol": "PG",
+    "fill": 172.3,
+    "exit": 174.135,
+    "r": 1.4919,
+    "pct": 0.01065,
+    "why": "target",
+    "spy_up": false
   }
 ]
