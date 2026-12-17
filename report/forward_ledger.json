@@ -3582,5 +3582,192 @@
     "pct": 0.01065,
     "why": "target",
     "spy_up": false
+  },
+  {
+    "strategy": "VWAP",
+    "date": "2026-12-17",
+    "symbol": "AMD",
+    "fill": 489.26,
+    "exit": 493.5674,
+    "r": 0.9977,
+    "pct": 0.008804,
+    "why": "target",
+    "spy_up": false
+  },
+  {
+    "strategy": "VWAP",
+    "date": "2026-12-17",
+    "symbol": "AVGO",
+    "fill": 380.4701,
+    "exit": 382.4425,
+    "r": 0.995,
+    "pct": 0.005184,
+    "why": "target",
+    "spy_up": false
+  },
+  {
+    "strategy": "VWAP",
+    "date": "2026-12-17",
+    "symbol": "META",
+    "fill": 703.27,
+    "exit": 705.8901,
+    "r": 0.9962,
+    "pct": 0.003726,
+    "why": "target",
+    "spy_up": false
+  },
+  {
+    "strategy": "VWAP",
+    "date": "2026-12-17",
+    "symbol": "MU",
+    "fill": 836.38,
+    "exit": 840.9569,
+    "r": 0.9978,
+    "pct": 0.005472,
+    "why": "target",
+    "spy_up": false
+  },
+  {
+    "strategy": "VWAP",
+    "date": "2026-12-17",
+    "symbol": "ORCL",
+    "fill": 119.37,
+    "exit": 118.6233,
+    "r": -1.0136,
+    "pct": -0.006255,
+    "why": "stop",
+    "spy_up": false
+  },
+  {
+    "strategy": "VWAP",
+    "date": "2026-12-17",
+    "symbol": "T",
+    "fill": 22.485,
+    "exit": 22.5529,
+    "r": 0.8716,
+    "pct": 0.00302,
+    "why": "target",
+    "spy_up": false
+  },
+  {
+    "strategy": "VWAP",
+    "date": "2026-12-17",
+    "symbol": "TSLA",
+    "fill": 375.91,
+    "exit": 377.5429,
+    "r": 0.9939,
+    "pct": 0.004344,
+    "why": "target",
+    "spy_up": false
+  },
+  {
+    "strategy": "S1",
+    "date": "2026-12-17",
+    "symbol": "AAPL",
+    "fill": 326.54,
+    "exit": 328.3075,
+    "r": 1.4916,
+    "pct": 0.005413,
+    "why": "target",
+    "spy_up": false
+  },
+  {
+    "strategy": "S1",
+    "date": "2026-12-17",
+    "symbol": "BAC",
+    "fill": 45.645,
+    "exit": 45.9087,
+    "r": 1.4452,
+    "pct": 0.005778,
+    "why": "target",
+    "spy_up": false
+  },
+  {
+    "strategy": "S1",
+    "date": "2026-12-17",
+    "symbol": "BMY",
+    "fill": 53.87,
+    "exit": 54.185,
+    "r": 0.9727,
+    "pct": 0.005847,
+    "why": "time",
+    "spy_up": false
+  },
+  {
+    "strategy": "S1",
+    "date": "2026-12-17",
+    "symbol": "CVS",
+    "fill": 77.01,
+    "exit": 76.96,
+    "r": -0.1429,
+    "pct": -0.000649,
+    "why": "time",
+    "spy_up": false
+  },
+  {
+    "strategy": "S1",
+    "date": "2026-12-17",
+    "symbol": "GE",
+    "fill": 326.86,
+    "exit": 325.335,
+    "r": -1.0066,
+    "pct": -0.004666,
+    "why": "stop",
+    "spy_up": false
+  },
+  {
+    "strategy": "S1",
+    "date": "2026-12-17",
+    "symbol": "INTU",
+    "fill": 274.55,
+    "exit": 276.335,
+    "r": 0.8417,
+    "pct": 0.006502,
+    "why": "time",
+    "spy_up": false
+  },
+  {
+    "strategy": "S1",
+    "date": "2026-12-17",
+    "symbol": "KHC",
+    "fill": 23.19,
+    "exit": 23.1199,
+    "r": -0.6096,
+    "pct": -0.003023,
+    "why": "time",
+    "spy_up": false
+  },
+  {
+    "strategy": "S1",
+    "date": "2026-12-17",
+    "symbol": "MS",
+    "fill": 166.12,
+    "exit": 167.1675,
+    "r": 1.4858,
+    "pct": 0.006306,
+    "why": "target",
+    "spy_up": false
+  },
+  {
+    "strategy": "S1",
+    "date": "2026-12-17",
+    "symbol": "UNP",
+    "fill": 277.885,
+    "exit": 276.19,
+    "r": -1.0059,
+    "pct": -0.0061,
+    "why": "stop",
+    "spy_up": false
+  },
+  {
+    "strategy": "S1",
+    "date": "2026-12-17",
+    "symbol": "VZ",
+    "fill": 47.82,
+    "exit": 47.995,
+    "r": 0.814,
+    "pct": 0.00366,
+    "why": "time",
+    "spy_up": false
   }
 ]
