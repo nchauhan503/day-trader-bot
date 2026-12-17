@@ -1,0 +1,15 @@
+Pre-market scan - Thu Dec 17, 5:00 AM PT
+Closes through 2026-12-16 | 1635 scanned | 564 setups
+
+Breakouts (79): MU $801.79, AVGO $360.68, WDC $347.80
+Oversold (232): MSFT $422.29, JPM $292.01, XOM $146.90
+Bull flags (96): CSCO $120.15, PLTR $182.96, APP $448.21
+Reclaimed 20d (122): AMD $454.45, SNDK $92.01, CRWV $47.16
+Bounce (164): NVDA $123.28, MSFT $422.29, JPM $292.01
+
+News:
+- MU: Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys
+- AVGO: AI's biggest bottleneck may be a $1.8 trillion financing gap
+- MSFT: OpenAI Could Make Its IPO Filing Public as Soon as February
+
+Free delayed data. Setups, not advice.
