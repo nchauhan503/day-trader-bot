@@ -1,0 +1,15 @@
+Pre-market scan - Fri Dec 18, 5:00 AM PT
+Closes through 2026-12-17 | 1605 scanned | 631 setups
+
+Breakouts (198): MU $859.81, SPCX $152.41, AVGO $389.05
+Oversold (98): CRM $159.24, LEN $66.09, LYB $46.50
+Bull flags (32): APP $450.08, IBM $270.82, RBLX $71.48
+Reclaimed 20d (194): AMZN $259.43, GOOGL $279.92, MRNA $242.05
+Bounce (192): MSFT $439.20, JPM $300.90, BAC $46.11
+
+News:
+- MU: Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia-Led Rally; Palantir Among Fi...
+- SPCX: 3 Stocks Ride on SpaceX's Sunday Launch, and TD Cowen Still Sees 47% Upside
+- CRM: 48% Upside for Microsoft? Morgan Stanley Thinks So, and Here’s How
+
+Free delayed data. Setups, not advice.
