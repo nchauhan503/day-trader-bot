@@ -1,0 +1,15 @@
+Pre-market scan - Mon Dec 21, 5:00 AM PT
+Closes through 2026-12-18 | 2059 scanned | 622 setups
+
+Breakouts (261): SPCX $154.00, AVGO $391.05, AMZN $264.38
+Oversold (119): CRM $157.66, GIS $29.93, LEN $64.02
+Bull flags (31): IBM $276.58, SHOP $165.71, BIIB $298.74
+Reclaimed 20d (186): NVDA $141.22, TSLA $393.33, GOOG $278.61
+Bounce (80): OTIS $68.69, AFL $113.63, LYB $46.99
+
+News:
+- SPCX: Elon Musk's SpaceX Stock Hits Snag in Historic Starship Test
+- AVGO: Why Broadcom Is Stepping In as Lenders Tighten the Leash on OpenAI
+- CRM: Opinion: AI Will Be “30, 40% of IT Budgets,” per Dan Ives. Microsoft Collects; Salesforce ...
+
+Free delayed data. Setups, not advice.
