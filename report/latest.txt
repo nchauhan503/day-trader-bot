@@ -1,15 +1,15 @@
-Pre-market scan - Mon Dec 21, 5:00 AM PT
-Closes through 2026-12-18 | 2059 scanned | 622 setups
+Pre-market scan - Tue Dec 22, 5:00 AM PT
+Closes through 2026-12-21 | 1488 scanned | 379 setups
 
-Breakouts (261): SPCX $154.00, AVGO $391.05, AMZN $264.38
-Oversold (119): CRM $157.66, GIS $29.93, LEN $64.02
-Bull flags (31): IBM $276.58, SHOP $165.71, BIIB $298.74
-Reclaimed 20d (186): NVDA $141.22, TSLA $393.33, GOOG $278.61
-Bounce (80): OTIS $68.69, AFL $113.63, LYB $46.99
+Breakouts (212): AMZN $269.62, AVGO $399.79, META $722.49
+Oversold (63): MSTR $57.98, CRM $155.35, LEN $62.88
+Bull flags (12): SHOP $173.65, MOD $252.40, BAH $107.32
+Reclaimed 20d (87): BAC $46.90, LNG $315.28, U $54.13
+Bounce (34): GIS $30.07, OTIS $69.71, LYB $47.30
 
 News:
-- SPCX: Elon Musk's SpaceX Stock Hits Snag in Historic Starship Test
-- AVGO: Why Broadcom Is Stepping In as Lenders Tighten the Leash on OpenAI
-- CRM: Opinion: AI Will Be “30, 40% of IT Budgets,” per Dan Ives. Microsoft Collects; Salesforce ...
+- AMZN: Vistra Stock Rose 6.5% On Amazon's Nuclear Power Deal
+- AVGO: Sundar Pichai and Mark Zuckerberg Are Spending $125 Billion. Broadcom Is Collecting a Big ...
+- MSTR: Bitmine’s $20 Billion Ethereum Buying Spree Is Over
 
 Free delayed data. Setups, not advice.

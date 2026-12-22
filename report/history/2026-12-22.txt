@@ -1,0 +1,15 @@
+Pre-market scan - Tue Dec 22, 5:00 AM PT
+Closes through 2026-12-21 | 1488 scanned | 379 setups
+
+Breakouts (212): AMZN $269.62, AVGO $399.79, META $722.49
+Oversold (63): MSTR $57.98, CRM $155.35, LEN $62.88
+Bull flags (12): SHOP $173.65, MOD $252.40, BAH $107.32
+Reclaimed 20d (87): BAC $46.90, LNG $315.28, U $54.13
+Bounce (34): GIS $30.07, OTIS $69.71, LYB $47.30
+
+News:
+- AMZN: Vistra Stock Rose 6.5% On Amazon's Nuclear Power Deal
+- AVGO: Sundar Pichai and Mark Zuckerberg Are Spending $125 Billion. Broadcom Is Collecting a Big ...
+- MSTR: Bitmine’s $20 Billion Ethereum Buying Spree Is Over
+
+Free delayed data. Setups, not advice.
