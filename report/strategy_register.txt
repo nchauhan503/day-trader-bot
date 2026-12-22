@@ -84,6 +84,37 @@ test. It is only a reason to log the rule forward. The forward log starts
 2026-12-16.
 
 ----------------------------------------------------------------------------
+S3  btc_drop_recovery   (registered 2026-12-21, before any run)
+
+Source: a published AI-trading article's example (not a validated method).
+Hypothesis: after Bitcoin falls more than 3% within one hour, price recovers
+above the event close within 4, 12 or 24 hours more often than it does on an
+ordinary hour.
+
+  Data       BTC-USD hourly bars, Yahoo Finance, the longest range it allows
+  Event      an hour whose close is more than 3% below the previous close
+  Recovery   a close at least k hours later (k = 4, 12, 24) above the event close
+  Entry      the open of the hour after the event (cannot be known at the event)
+  Cost       10 bps round trip, a rough retail crypto fee plus spread
+  Baseline   the same recovery test on every hour, not only drop hours.
+             The drop result counts only if it beats this baseline by more
+             than the cost.
+  Overlap    one event per 24 hours, so a single crash counts once
+  PASS (forward only) on all three horizons:
+    mean excess return after costs > 0, t >= 2 on distinct dates
+
+Data status: first look only. Scored once, not tuned.
+
+First look (2026-12-21), BTC-USD hourly, Dec 2024 to Dec 2026, 17,489 hours:
+  Drops (>3% in one hour): 14 events
+  4h   mean excess -0.71% vs all hours, t -1.1, win 50%
+  12h  mean excess -0.39% vs all hours, t -0.5, win 57%
+  24h  mean excess +0.93% vs all hours, t +0.5, win 64%
+Verdict: 14 events is far too few. None of the horizons reaches t 2, and the
+24-hour gap rests on 14 events. This is not evidence of an edge. Do not trade
+it. It is not logged forward unless someone registers a larger test.
+
+----------------------------------------------------------------------------
 Reference, not a new strategy: the live rule (lab_fund.py, baseline), 2-hour
 hold with the 1 ATR stop and 1R target. Already tested; kept for comparison.
 
