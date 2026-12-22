@@ -1,3 +1,13 @@
+DECISION 2026-12-21
+  Stop searching for another chart rule. The published evidence, and our own
+  tests, say simple chart rules on liquid US stocks do not beat costs for a
+  retail trader. The VWAP candidate and S1 are rejected (see
+  report/forward_rule.txt). Intraday alerts stay paused.
+  Keep S2 logging until it has enough forward trades to pass or fail its own
+  rule. Do not add a new strategy until that verdict.
+  For money that has to be invested now, these tests have not beaten holding
+  a broad index. That is the comparison any future rule has to clear.
+
 STRATEGY REGISTER
 
 Every strategy is written down here before it is run. A rule may not change

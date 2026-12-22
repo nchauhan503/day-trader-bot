@@ -25,6 +25,7 @@ RULE = ROOT / "report" / "forward_rule.txt"
 SESSIONS = ROOT / "report" / "forward_sessions.json"
 START = "2026-11-18"          # first session after the data the lab read
 S1_START = "2026-11-30"       # first session after S1 was registered
+CLOSED = "2026-12-21"         # both tests rejected; see report/forward_rule.txt
 MIN_SESSIONS = 20
 
 
@@ -51,6 +52,9 @@ def log_day(day):
     """Log one session. Idempotent: a day already in the ledger is skipped."""
     if day < START:
         print("forward: %s is before the forward window (%s), not logged" % (day, START))
+        return 0
+    if day >= CLOSED:
+        print("forward: closed on %s, not logged" % CLOSED)
         return 0
     if not RULE.exists():
         RULE.parent.mkdir(parents=True, exist_ok=True)

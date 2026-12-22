@@ -13,3 +13,19 @@ Decision, read after 20 logged sessions with the SPY-uptrend flag:
   Otherwise REJECT. A reject means the training result was chance.
 
 No parameter may change during the forward test. Any change restarts it.
+
+REJECTED 2026-12-21. Logging stopped. The ledger is kept.
+
+Reading used: the rule asks for 20 sessions that have the SPY-uptrend flag.
+That count was 6. The looser reading, 20 sessions of any kind, was also met
+(20 sessions through 2026-12-18). Both readings fail the pass bar.
+
+As of 2026-12-20:
+  SPY-uptrend candidate: 139 trades, 6 flagged sessions, mean R +0.10, t +1.23.
+  Day-level mean about +0.16R, t about +1.0, 4 of 6 days positive.
+  t is below 2, and 6 days cannot support the two-half check.
+  S1: 112 trades over 15 sessions, mean R -0.04, t -0.37. Fails mean R > 0
+  and t >= 2.
+
+This is "not proven", not a proof that the rules lose. It is enough to stop
+watching them. No further chart-rule test will be opened on this window.
