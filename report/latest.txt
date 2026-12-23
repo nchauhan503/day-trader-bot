@@ -1,15 +1,15 @@
-Pre-market scan - Tue Dec 22, 5:00 AM PT
-Closes through 2026-12-21 | 1488 scanned | 379 setups
+Pre-market scan - Wed Dec 23, 5:00 AM PT
+Closes through 2026-12-21 | 1364 scanned | 322 setups
 
-Breakouts (212): AMZN $269.62, AVGO $399.79, META $722.49
-Oversold (63): MSTR $57.98, CRM $155.35, LEN $62.88
-Bull flags (12): SHOP $173.65, MOD $252.40, BAH $107.32
-Reclaimed 20d (87): BAC $46.90, LNG $315.28, U $54.13
-Bounce (34): GIS $30.07, OTIS $69.71, LYB $47.30
+Breakouts (182): AMZN $269.62, AVGO $399.79, META $722.49
+Oversold (53): CRM $155.35, LEN $62.88, DHI $128.23
+Bull flags (15): SHOP $173.65, MOD $252.40, BIIB $297.38
+Reclaimed 20d (69): BAC $46.90, LNG $315.28, MPC $362.50
+Bounce (30): GIS $30.07, LYB $47.30, DOW $26.11
 
 News:
-- AMZN: Vistra Stock Rose 6.5% On Amazon's Nuclear Power Deal
-- AVGO: Sundar Pichai and Mark Zuckerberg Are Spending $125 Billion. Broadcom Is Collecting a Big ...
-- MSTR: Bitmine’s $20 Billion Ethereum Buying Spree Is Over
+- AMZN: Vistra is Down 8% in 2026: Bank of America Predicts 45% Returns in The Next Year
+- AVGO: Erste upgrades Broadcom, SpaceX and Inditex, sees positive 2027 for stocks
+- CRM: ServiceNow Shed 50% in 2026: Wells Fargo Says It Will Double in Price
 
 Free delayed data. Setups, not advice.
