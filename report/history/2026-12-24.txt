@@ -1,0 +1,15 @@
+Pre-market scan - Thu Dec 24, 5:00 AM PT
+Closes through 2026-12-23 | 1238 scanned | 271 setups
+
+Breakouts (126): SPCX $154.91, AMZN $273.24, PLTR $207.83
+Oversold (40): CRM $153.80, LEN $63.32, FIVE $176.16
+Bull flags (12): CSCO $131.09, LSCC $183.90, CPRT $33.83
+Reclaimed 20d (89): NVDA $140.81, MSFT $460.21, TSM $349.85
+Bounce (32): LEN $63.32, FIVE $176.16, WSM $177.42
+
+News:
+- SPCX: Stifel Raises SpaceX Stock Target to $225 After Starship Success
+- AMZN: The AI Boom Is Creating a Bigger Opportunity for This Semiconductor Software Company
+- CRM: Salesforce (CRM): Soros Bought Near $229, and the Stock Is Now Near $154
+
+Free delayed data. Setups, not advice.

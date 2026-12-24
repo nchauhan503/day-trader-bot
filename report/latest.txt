@@ -1,15 +1,15 @@
-Pre-market scan - Wed Dec 23, 5:00 AM PT
-Closes through 2026-12-21 | 1364 scanned | 322 setups
+Pre-market scan - Thu Dec 24, 5:00 AM PT
+Closes through 2026-12-23 | 1238 scanned | 271 setups
 
-Breakouts (182): AMZN $269.62, AVGO $399.79, META $722.49
-Oversold (53): CRM $155.35, LEN $62.88, DHI $128.23
-Bull flags (15): SHOP $173.65, MOD $252.40, BIIB $297.38
-Reclaimed 20d (69): BAC $46.90, LNG $315.28, MPC $362.50
-Bounce (30): GIS $30.07, LYB $47.30, DOW $26.11
+Breakouts (126): SPCX $154.91, AMZN $273.24, PLTR $207.83
+Oversold (40): CRM $153.80, LEN $63.32, FIVE $176.16
+Bull flags (12): CSCO $131.09, LSCC $183.90, CPRT $33.83
+Reclaimed 20d (89): NVDA $140.81, MSFT $460.21, TSM $349.85
+Bounce (32): LEN $63.32, FIVE $176.16, WSM $177.42
 
 News:
-- AMZN: Vistra is Down 8% in 2026: Bank of America Predicts 45% Returns in The Next Year
-- AVGO: Erste upgrades Broadcom, SpaceX and Inditex, sees positive 2027 for stocks
-- CRM: ServiceNow Shed 50% in 2026: Wells Fargo Says It Will Double in Price
+- SPCX: Stifel Raises SpaceX Stock Target to $225 After Starship Success
+- AMZN: The AI Boom Is Creating a Bigger Opportunity for This Semiconductor Software Company
+- CRM: Salesforce (CRM): Soros Bought Near $229, and the Stock Is Now Near $154
 
 Free delayed data. Setups, not advice.
