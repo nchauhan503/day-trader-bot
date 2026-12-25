@@ -1,15 +1,16 @@
-Pre-market scan - Thu Dec 24, 5:00 AM PT
-Closes through 2026-12-23 | 1238 scanned | 271 setups
+Pre-market scan - Fri Dec 25, 5:00 AM PT
+Closes through 2026-12-24 | 652 scanned | 196 setups
+WARNING: thin data (652 charts) - source may be throttling this host.
 
-Breakouts (126): SPCX $154.91, AMZN $273.24, PLTR $207.83
-Oversold (40): CRM $153.80, LEN $63.32, FIVE $176.16
-Bull flags (12): CSCO $131.09, LSCC $183.90, CPRT $33.83
-Reclaimed 20d (89): NVDA $140.81, MSFT $460.21, TSM $349.85
-Bounce (32): LEN $63.32, FIVE $176.16, WSM $177.42
+Breakouts (106): SPCX $155.15, META $736.89, AMZN $274.21
+Oversold (6): CRM $156.67, FIVE $171.35, LEN $63.16
+Bull flags (19): META $736.89, AVGO $398.38, CSCO $133.23
+Reclaimed 20d (65): AAPL $345.67, WMT $124.71, IREN $13.74
+Bounce (13): CRM $156.67, XIFR $10.78, LYB $47.13
 
 News:
-- SPCX: Stifel Raises SpaceX Stock Target to $225 After Starship Success
-- AMZN: The AI Boom Is Creating a Bigger Opportunity for This Semiconductor Software Company
-- CRM: Salesforce (CRM): Soros Bought Near $229, and the Stock Is Now Near $154
+- SPCX: Anthropic vs. SpaceX: Which Stock Is the Better Buy?
+- META: Big Tech Nearly Doubled Its Capital Spending In 2026. Was The AI Gold Rush Worth It?
+- CRM: Salesforce’s 15% One Month Drop Caps a Volatile Year: Guggenheim Predicts 90% Returns in 1...
 
 Free delayed data. Setups, not advice.
