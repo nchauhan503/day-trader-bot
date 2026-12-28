@@ -1,11 +1,11 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-25T13:00:26Z",
+  "created_at": "2026-12-28T13:00:33Z",
   "mode": "daily",
   "as_of": "2026-12-24 close",
-  "universe": 5895,
+  "universe": 5893,
   "scanned": 652,
-  "failed": 0,
+  "failed": 1,
   "source": "yahoo",
   "filters": {
     "min_price": 5.0,
