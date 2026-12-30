@@ -1,0 +1,32 @@
+name: etf-lab
+
+# Manual research run. Sends nothing to the phone.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  lab:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install numpy
+      - run: python etf_lab.py
+      - run: python chart_lab.py
+      - name: Save the report
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add report/etf_lab.txt report/chart_lab.txt
+          git diff --cached --quiet && exit 0
+          git commit -m "etf-lab: results"
+          git pull --rebase origin main
+          git push

@@ -142,3 +142,52 @@ Data status for every strategy in this file
   their held-out numbers are the first look. They still count as one look.
   Any strategy that stays positive should go to the forward log before it
   is trusted.
+
+----------------------------------------------------------------------------
+S4, S5, S6  monthly ETF rules   (registered 2026-12-30, before any run)
+
+Why: this replaces the 2026-12-21 decision to add nothing until S2 has a
+verdict, at the user's request. These are not chart rules on single stocks.
+They trade once a month, so the alert delay and the spread hardly matter, and
+ETFs have 20 years of free data without the survivorship problem of testing
+today's S&P 100 backwards.
+
+  Common     signal at the last close of the month, traded at the next
+             session's close, 10 bps per side, dividends included, cash = SHY
+  S4         nine original sector SPDRs. Rank by return from 12 months ago to
+             1 month ago. Hold the top 3 equally. A pick below its 10-month
+             average is held as cash instead.
+  S5         SPY, EFA, IEF, VNQ, GLD at 20% each. Any below its 10-month
+             average is held as cash instead.
+  S6         SPY when above its 10-month average, otherwise cash.
+  Benchmark  holding SPY over the same dates
+
+  PASS needs the same kind of win in the full period and in each half:
+    "return"  higher CAGR and a Sharpe at least equal to SPY's, or
+    "risk"    higher Sharpe and a worst drop at least one third smaller
+  AND every nearby setting (8, 10, 12 month average; for S4 also 6, 9, 12
+  month ranking) has a Sharpe above SPY's. Nearby settings are a check. None
+  of them may be picked as the new rule.
+
+Data status: these ideas were published using some of this history, so a pass
+is permission to start a forward paper log, not proof.
+
+----------------------------------------------------------------------------
+S7  chart rules by sector   (registered 2026-12-30, before any run)
+
+Question from the user: across common chart rules and industries, do a few work?
+
+  Pairs      12 rules in chart_lab.rules() x the nine original sector SPDRs = 108.
+             Textbook settings only. All 108 are counted in the report.
+  Position   own the sector or hold cash (SHY). Signal at a close, traded at the
+             next close, 10 bps per side, dividends included.
+  Step 1     data to 2014-12-31. "Promising" = Sharpe above holding the sector
+             AND luck p < 0.05, where luck is the rule's own buy/sell calendar
+             slid to other dates.
+  Step 2     the promising pairs only, unchanged, from 2015-01-01.
+             PASS   Sharpe above holding AND p < 0.05 / number of promising pairs
+             WATCH  Sharpe above holding AND p < 0.05
+             Either one may start a forward paper log. WATCH is weaker evidence.
+  Otherwise  REJECT. A pair that only works after 2015 does not count: picking
+             it would use the test years to choose it.
+  No rule, setting or sector may be added to S7 after the first run.
