@@ -1,15 +1,15 @@
-Pre-market scan - Tue Dec 29, 5:00 AM PT
-Closes through 2026-12-28 | 1121 scanned | 186 setups
+Pre-market scan - Wed Dec 30, 5:00 AM PT
+Closes through 2026-12-29 | 1175 scanned | 223 setups
 
-Breakouts (85): AVGO $404.12, CRWV $57.79, BRK.B $589.19
-Oversold (18): CRM $156.03, FIVE $166.65, LEN $63.96
-Bull flags (41): SPCX $154.47, META $729.11, AVGO $404.12
-Reclaimed 20d (49): INTC $58.44, UNH $355.21, USAR $6.89
-Bounce (6): LEN $63.96, FIG $14.16, BBWI $13.79
+Breakouts (84): CSCO $134.95, PANW $507.71, PLTR $208.53
+Oversold (16): CRM $156.29, FIVE $166.64, LEN $63.29
+Bull flags (87): SPCX $154.50, META $722.07, AVGO $397.98
+Reclaimed 20d (44): IONQ $32.05, MRNA $251.00, LNG $318.12
+Bounce (2): CRM $156.29, CVI $26.22
 
 News:
-- AVGO: 3 long-term tech stocks to buy and hold through AI uncertainty
-- CRWV: Jensen Huang’s Family Still Holds $115 Billion of Nvidia After a $126 Million Gift
-- CRM: Some of the wildest stuff tech CEOs said in 2026
+- CSCO: How Far Could Broadcom Stock Fall Next Year?
+- PANW: 4 cybersecurity stocks to buy in the sector’s new golden age
+- CRM: “Less Than 1% of All Corporations” Use AI Agents Yet, per Dan Niles. That’s a Long Runway ...
 
 Free delayed data. Setups, not advice.
