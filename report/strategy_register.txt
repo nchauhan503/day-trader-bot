@@ -88,6 +88,13 @@ costs only in larger, liquid names, so the universe is the S&P 100 list.
     3. mean excess return > 0 in each half of the forward sessions
   Otherwise REJECT.
 
+Correction 2026-12-30: the forward log from 2026-12-16 to 2026-12-30 is VOID.
+The GitHub runs had no SEC filing data, so no signal was possible. No forward
+trade was ever recorded or scored. The rule above is unchanged. The logger now
+downloads filings each day, refuses to record a day without them, enforces the
+one-position-per-name line, and skips market holidays. The forward window
+restarts 2026-12-31. The void rows are in report/swing_forward_void.json.
+
 Data status: daily closes cover one year, and EPS filings are the point-in-time
 copies in data/fund. The historical run below is a first look, not a clean
 test. It is only a reason to log the rule forward. The forward log starts

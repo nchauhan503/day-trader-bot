@@ -20,7 +20,10 @@ COST = 0.0010          # 10 bps round trip
 EVENT_SESSIONS = 5
 HOLD = 10
 MA = 20
-FORWARD_START = "2026-12-16"
+# Restarted. Rows from 2026-12-16 to 2026-12-30 were logged with no SEC data and
+# are kept, void, in report/swing_forward_void.json.
+FORWARD_START = "2026-12-31"
+MAX_MISSING = 8        # names allowed to lack filings or prices before a day is refused
 
 
 def sessions(rows):
@@ -123,11 +126,55 @@ def main():
 
 
 FWD = ROOT / "report" / "swing_forward.json"
+STATUS = ROOT / "report" / "swing_status.json"
+
+
+class DataMissing(RuntimeError):
+    """Too little data to tell "no signal" from "could not look"."""
+
+
+def write_status(day, ok, detail):
+    STATUS.write_text(json.dumps({"day": day, "ok": ok, "detail": detail}, indent=2) + "\n")
+
+
+def require_data(day):
+    """Download today's filings, then refuse the day unless the data is there.
+
+    data/ is gitignored and every GitHub run starts empty, so without this
+    step fp.load() returns {} for every name and each day reads as "no signal".
+    """
+    fp.fetch_all(max_failures=MAX_MISSING)
+    no_filings = [s for s in fp.UNIVERSE if not lf2.quarterly_filed_dates(s)]
+    no_price = []
+    for s in fp.UNIVERSE:
+        try:
+            if day not in sessions(lab.daily_closes(s)):
+                no_price.append(s)
+        except Exception:
+            no_price.append(s)
+    for what, names in (("filings", no_filings), ("prices", no_price)):
+        if len(names) > MAX_MISSING:
+            raise DataMissing("%s missing for %d of %d names"
+                              % (what, len(names), len(fp.UNIVERSE)))
+    return "filings %d/%d, prices %d/%d" % (
+        len(fp.UNIVERSE) - len(no_filings), len(fp.UNIVERSE),
+        len(fp.UNIVERSE) - len(no_price), len(fp.UNIVERSE))
+
+
+def holding(sym, day, rows):
+    """True while an earlier signal for `sym` is still open on `day`.
+
+    The registered rule allows one position per name. Same window as
+    busy_until in trades_for().
+    """
+    sess = sessions(lab.daily_closes(sym))
+    return any(r["sym"] == sym and r["signal"] in sess
+               and sess.index(r["signal"]) < sess.index(day) <= sess.index(r["signal"]) + 1 + HOLD
+               for r in rows)
 
 
 def signals_on(day):
     """Names that meet the S2 signal on `day`, using data up to that day only."""
-    spy = lab.daily_closes("SPY")
     out = []
     for sym in fp.UNIVERSE:
         try:
@@ -159,7 +206,17 @@ def forward(day):
     if day < FORWARD_START:
         print("swing: %s is before the forward window" % day)
         return 0
-    names = signals_on(day)
+    if day not in sessions(lab.daily_closes("SPY")):
+        print("swing: %s has no SPY close (holiday?), not recorded" % day)
+        return 0
+    try:
+        detail = require_data(day)
+    except Exception as exc:
+        # Record nothing, so the next pass tries this day again.
+        write_status(day, False, str(exc))
+        raise
+    write_status(day, True, detail)
+    names = [s for s in signals_on(day) if not holding(s, day, rows)]
     for s in names:
         rows.append({"signal": day, "sym": s, "scored": False})
     if not names:

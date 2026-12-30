@@ -12,6 +12,7 @@ Nothing is bought. Paper mode.
 """
 
 import datetime
+import json
 import os
 import shutil
 import subprocess
@@ -47,6 +48,12 @@ def push_report(topic):
     score = ROOT / "report" / "scorecard.txt"
     if score.exists():
         extra = "\n\n" + "\n".join(score.read_text().splitlines()[:3])
+    # A broken S2 log used to look exactly like a quiet one. Say so instead.
+    status = ROOT / "report" / "swing_status.json"
+    if status.exists():
+        s2 = json.loads(status.read_text())
+        if not s2.get("ok"):
+            extra += "\n\nWARNING: S2 test not logged %s: %s" % (s2.get("day"), s2.get("detail"))
     body = (REPORT.read_text().rstrip() + extra + "\n").encode("utf-8")
     req = urllib.request.Request(
         "https://ntfy.sh/" + topic, data=body, method="POST")

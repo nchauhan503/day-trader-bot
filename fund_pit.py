@@ -64,10 +64,13 @@ def cik_map():
     return {v["ticker"].upper(): v["cik_str"] for v in t.values()}
 
 
-def fetch_all(names=None, pause=0.2):
+def fetch_all(names=None, pause=0.2, max_failures=None):
+    """Download facts per name. With max_failures set, give up early instead of
+    waiting out a timeout on every name when SEC is unreachable."""
     CACHE.mkdir(parents=True, exist_ok=True)
     ciks = cik_map()
     out = {}
+    failures = 0
     for tk in (names or UNIVERSE):
         sec_name = tk.replace("-", ".")  # BRK-B is listed as BRK.B in SEC data
         cik = ciks.get(sec_name) or ciks.get(tk)
@@ -79,6 +82,10 @@ def fetch_all(names=None, pause=0.2):
             doc = _get("https://data.sec.gov/api/xbrl/companyfacts/CIK%010d.json" % cik)
         except Exception as exc:
             out[tk] = "fetch failed: %s" % exc
+            failures += 1
+            if max_failures is not None and failures > max_failures:
+                raise RuntimeError("SEC download failed for %d names, last %s: %s"
+                                   % (failures, tk, exc))
             continue
         path.write_text(json.dumps(_extract(doc)))
         out[tk] = "ok"
