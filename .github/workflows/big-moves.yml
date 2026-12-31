@@ -1,0 +1,37 @@
+name: big-moves
+
+# Manual. Writes report/big_moves.txt. Sends nothing to the phone.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  watchlist:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install numpy
+      - name: Build the watchlist
+        env:
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+        run: |
+          mkdir -p trader
+          python -c "import json,os;ua=os.environ.get('SEC_USER_AGENT');ua and json.dump({'sec_user_agent':ua},open('trader/config.json','w'))"
+          python big_moves.py
+      - name: Save the report
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add report/big_moves.txt
+          git diff --cached --quiet && exit 0
+          git commit -m "big-moves: watchlist"
+          git pull --rebase origin main
+          git push
