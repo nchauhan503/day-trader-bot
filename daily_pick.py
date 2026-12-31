@@ -34,7 +34,7 @@ RISK = 50.0                   # planned dollars lost at the stop
 SLIP = 0.0005                 # each side
 COOLDOWN = 20                 # sessions before a name can be picked again
 KINDS = {"SHORT": (2.0, 3.0, 20), "LONG": (4.0, 8.0, 126)}   # stop ATR, target ATR, sessions
-SKIP = ("warrant", " right", " unit", "preferred", "acquisition corp", "% ", " notes")
+SKIP = ("acquisition corp", " etf", "qqq", " fund", "ishares")
 
 
 def get(url, headers=None):
@@ -52,23 +52,20 @@ def get(url, headers=None):
 # ------------------------------------------------------------------ data
 
 def universe():
-    """[(symbol, name, sector, cik)], largest first, one share class per company."""
-    d = get("https://api.nasdaq.com/api/screener/stocks?tableonly=true&download=true&exchange=nasdaq",
-            {"User-Agent": UA, "Accept": "application/json", "Accept-Language": "en-US"})
-    ciks, seen, out = fp.cik_map(), set(), []
+    """[(symbol, name, "", cik)] from the SEC's own list, one share class per company.
 
-    def cap(r):
-        try:
-            return float(str(r.get("marketCap") or 0).replace(",", ""))
-        except ValueError:
-            return 0.0
-    for r in sorted(d["data"]["rows"], key=cap, reverse=True):
-        s, name = r["symbol"].strip().replace("/", "-"), r["name"].strip()
-        cik = ciks.get(s) or ciks.get(s.replace("-", "."))
-        if cap(r) <= 0 or cik is None or cik in seen or any(k in name.lower() for k in SKIP):
+    The SEC file runs roughly from the largest company down. That order is not
+    documented, so "500 largest" is approximate.
+    """
+    d = fp._get("https://www.sec.gov/files/company_tickers_exchange.json")
+    at = {k: i for i, k in enumerate(d["fields"])}
+    seen, out = set(), []
+    for r in d["data"]:
+        s, name, cik = r[at["ticker"]], r[at["name"]] or "", r[at["cik"]]
+        if r[at["exchange"]] != "Nasdaq" or not s or cik in seen or any(k in name.lower() for k in SKIP):
             continue
         seen.add(cik)
-        out.append((s, name, r.get("sector") or "", cik))
+        out.append((s, name.title() if name.isupper() else name, "", cik))
         if len(out) == TOP:
             return out
     raise RuntimeError("only %d Nasdaq companies found, expected %d" % (len(out), TOP))

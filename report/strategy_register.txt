@@ -199,7 +199,9 @@ Asked for by the user: read fundamentals and the chart of the 500 largest
 Nasdaq companies, send one signal a day with reason, entry, exit and horizon.
 
   Universe   500 largest Nasdaq-listed companies that file with the SEC, one
-             share class each. Price $5+, average daily trading $20M+.
+             share class each. Taken from the top of the SEC's ticker list, which
+             runs roughly largest first (Nasdaq's own list blocked the runner;
+             changed 2026-12-30 before any result). Price $5+, average daily trading $20M+.
   Chart      close > 50-day average > 200-day average, 12-month return to last
              month above zero, close no more than 4 ATR above the 50-day.
   Business   latest quarter's EPS and sales up on a year ago, operating margin
