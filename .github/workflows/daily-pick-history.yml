@@ -3,6 +3,10 @@ name: daily-pick-history
 # Manual. Replays the daily signal rule over past years. Sends nothing.
 on:
   workflow_dispatch:
+    inputs:
+      tiers:
+        description: "Tiers to replay, such as: 2 3. Empty runs the 500 largest."
+        default: ""
 
 permissions:
   contents: write
@@ -22,16 +26,24 @@ jobs:
       - name: Replay
         env:
           SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+          TIERS: ${{ inputs.tiers }}
         run: |
           mkdir -p trader
           python -c "import json,os;ua=os.environ.get('SEC_USER_AGENT');ua and json.dump({'sec_user_agent':ua},open('trader/config.json','w'))"
-          python daily_pick.py history
-          python daily_pick.py preview
+          case "$TIERS" in *[!23\ ]*) echo "tiers must be 2 and/or 3"; exit 1;; esac
+          for t in $TIERS; do
+            python daily_pick.py history $t
+            python daily_pick.py preview $t
+          done
+          if [ -z "$TIERS" ]; then
+            python daily_pick.py history
+            python daily_pick.py preview
+          fi
       - name: Save the report
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add report/daily_pick_history.txt report/daily_pick_history.json report/daily_pick_preview.txt
+          git add report/*pick_history.txt report/*pick_history.json report/*pick_preview.txt
           git diff --cached --quiet && exit 0
           git commit -m "daily-pick: history replay"
           git pull --rebase origin main

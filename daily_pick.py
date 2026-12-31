@@ -27,14 +27,25 @@ MESSAGE = fp.ROOT / "report" / "daily_pick.txt"
 HISTORY = fp.ROOT / "report" / "daily_pick_history.txt"
 RECORD = fp.ROOT / "report" / "daily_pick_history.json"
 UA = "Mozilla/5.0"
-TOP = 500
+TOP, START = 500, 0           # how many companies, after skipping this many larger ones
+INDEX = "QQQ"
 MIN_PRICE, MIN_DOLLARS = 5.0, 20e6
 STALE_DAYS = 200              # newest quarter must have ended within this
 RISK = 50.0                   # planned dollars lost at the stop
 SLIP = 0.0005                 # each side
+# S9: the same rule further down the list. rank to start at, minimum daily
+# trading, slippage each side, fund to compare with.
+TIERS = {"2": (500, 3e6, 0.0025, "IWM"), "3": (1000, 1e6, 0.0050, "IWM")}
 COOLDOWN = 20                 # sessions before a name can be picked again
 KINDS = {"SHORT": (2.0, 3.0, 20), "LONG": (4.0, 8.0, 126)}   # stop ATR, target ATR, sessions
 SKIP = ("acquisition corp", " etf", "qqq", " fund", "ishares")
+
+
+def use_tier(t):
+    global START, MIN_DOLLARS, SLIP, INDEX, LEDGER, MESSAGE, HISTORY, RECORD
+    START, MIN_DOLLARS, SLIP, INDEX = TIERS[t]
+    LEDGER, MESSAGE, HISTORY, RECORD = (
+        p.with_name(p.name.replace("daily_pick", "tier%s_pick" % t)) for p in (LEDGER, MESSAGE, HISTORY, RECORD))
 
 
 def get(url, headers=None):
@@ -66,9 +77,9 @@ def universe():
             continue
         seen.add(cik)
         out.append((s, name.title() if name.isupper() else name, "", cik))
-        if len(out) == TOP:
-            return out
-    raise RuntimeError("only %d Nasdaq companies found, expected %d" % (len(out), TOP))
+        if len(out) == START + TOP:
+            return out[START:]
+    raise RuntimeError("only %d Nasdaq companies found, expected %d" % (len(out), START + TOP))
 
 
 def bars(sym, years, today):
@@ -86,6 +97,11 @@ def bars(sym, years, today):
     a = np.array([r[1:] for r in rows], float).reshape(-1, 5)
     return {"d": d, "ix": {k: i for i, k in enumerate(d)}, "o": a[:, 0], "h": a[:, 1],
             "l": a[:, 2], "c": a[:, 3], "v": a[:, 4]}
+
+
+def tradable(b):
+    with np.errstate(invalid="ignore"):
+        return (b["c"] >= MIN_PRICE) & (roll(b["c"] * b["v"], 20) >= MIN_DOLLARS)
 
 
 def many(fn, items, workers=6):
@@ -123,7 +139,7 @@ def chart(b):
         mom[252:] = c[231:n - 21] / c[:n - 252] - 1
     with np.errstate(invalid="ignore"):
         ok = ((c > m50) & (m50 > m200) & (mom > 0) & (c <= m50 + 4 * atr)
-              & (c >= MIN_PRICE) & (roll(c * b["v"], 20) >= MIN_DOLLARS))
+              & tradable(b))
     return {"ok": ok, "atr": atr, "m50": m50, "m200": m200, "mom": mom}
 
 
@@ -230,9 +246,9 @@ def record(rows):
     if not done:
         return "Paper record: none closed yet, %d open." % live
     q = [r["ret"] - r["qqq"] for r in done if r.get("qqq") is not None]
-    return "Paper record: %d closed, %.0f%% won, average %+.1f%%, %+.1f%% against QQQ. %d open." % (
+    return "Paper record: %d closed, %.0f%% won, average %+.1f%%, %+.1f%% against %s. %d open." % (
         len(done), 100 * sum(r["ret"] > 0 for r in done) / len(done),
-        100 * sum(r["ret"] for r in done) / len(done), 100 * sum(q) / max(1, len(q)), live)
+        100 * sum(r["ret"] for r in done) / len(done), 100 * sum(q) / max(1, len(q)), INDEX, live)
 
 
 def settle(rows, qqq, today):
@@ -264,17 +280,17 @@ def signal(today=None, save=True):
     today = today or datetime.datetime.now(datetime.timezone.utc).astimezone(
         __import__("zoneinfo").ZoneInfo("America/New_York")).date().isoformat()
     rows = json.loads(LEDGER.read_text()) if LEDGER.exists() else []
-    qqq = bars("QQQ", 2, today)
+    qqq = bars(INDEX, 2, today)
     day = qqq["d"][-1]
     if fp._days(day, today) > 5:
-        raise RuntimeError("newest QQQ price is %s, too old" % day)
+        raise RuntimeError("newest index price is %s, too old" % day)
     if any(r["signal"] == day for r in rows):
         return None
     closed = settle(rows, qqq, today)
     uni = universe()
     px = many(lambda u: bars(u[0], 2, today), uni)
     fresh = [(u, b) for u, b in zip(uni, px) if b and b["d"] and b["d"][-1] == day]
-    if len(fresh) < 0.9 * TOP:
+    if len(fresh) < 0.8 * TOP:
         raise RuntimeError("prices for only %d of %d stocks" % (len(fresh), TOP))
     recent = set(qqq["d"][-COOLDOWN:])
     busy = {r["sym"] for r in rows if r.get("sym") and (
@@ -312,7 +328,7 @@ def preview():
     """Tonight's pick from the latest finished session. Saves no trade, sends nothing."""
     ny = datetime.datetime.now(__import__("zoneinfo").ZoneInfo("America/New_York"))
     text = signal((ny + datetime.timedelta(hours=7)).date().isoformat(), save=False)
-    (fp.ROOT / "report" / "daily_pick_preview.txt").write_text(
+    MESSAGE.with_name(MESSAGE.name.replace("pick.txt", "pick_preview.txt")).write_text(
         "PREVIEW made %s New York time. Not sent, not in the paper record.\n\n%s\n" % (ny.strftime("%Y-%m-%d %H:%M"), text))
     print(text)
 
@@ -325,7 +341,7 @@ def tstat(x):
 
 def replay(stocks, facts, qqq):
     """Run the daily rule over every past session. stocks: [(u, bars)]."""
-    ch = [chart(b) for _, b in stocks]
+    ch, can = [chart(b) for _, b in stocks], [tradable(b) for _, b in stocks]
     filed = [sorted({r["filed"] for m in f.values() for r in m}) if f else [] for f in facts]
     memo, last, until, out = {}, {}, {}, []
     for t in range(253, len(qqq["d"]) - 1):
@@ -356,7 +372,8 @@ def replay(stocks, facts, qqq):
             until[c["sym"]] = "9999"
             continue
         until[c["sym"]] = r["exit_day"]
-        same = [v for v in (over(x, r["entry_day"], r["exit_day"]) for _, x in stocks) if v is not None]
+        same = [v for v in (over(x, r["entry_day"], r["exit_day"]) for n, (_, x) in enumerate(stocks)
+                              if day in x["ix"] and can[n][x["ix"][day]]) if v is not None]
         out.append(dict(r, sym=c["sym"], signal=day, kind=p["kind"], same=float(np.mean(same)),
                         qqq=over(qqq, r["entry_day"], r["exit_day"])))
     return out
@@ -369,13 +386,16 @@ def summary(out, note=""):
 
     def row(name, x):
         w, l = [r["ret"] for r in x if r["ret"] > 0], [r["ret"] for r in x if r["ret"] <= 0]
-        return "%-12s %5d trades  won %3.0f%%  win %+5.1f%%  loss %+5.1f%%  avg %+5.2f%%  QQQ %+5.2f%%  same list %+5.2f%%" % (
+        return "%-12s %5d trades  won %3.0f%%  win %+5.1f%%  loss %+5.1f%%  avg %+5.2f%%  %s %+5.2f%%  same list %+5.2f%%" % (
             name, len(x), 100 * len(w) / len(x), 100 * np.mean(w or [0]), 100 * np.mean(l or [0]),
-            100 * np.mean([r["ret"] for r in x]), 100 * np.mean([r["qqq"] for r in x]),
+            100 * np.mean([r["ret"] for r in x]), INDEX, 100 * np.mean([r["qqq"] for r in x]),
             100 * np.mean([r["same"] for r in x]))
-    o = ["S8 one signal a day, replayed %s to %s. %s" % (tr[0]["signal"], tr[-1]["signal"], note),
-         "QQQ and 'same list' are the returns over the same days as each trade.",
-         "The list is TODAY'S 500 largest, so every past number is flattered. 'Same list' carries",
+    o = ["One signal a day, companies %d to %d, replayed %s to %s. %s" % (
+            START + 1, START + TOP, tr[0]["signal"], tr[-1]["signal"], note),
+         "Slippage %.2f%% each side. Minimum daily trading $%.0fM." % (100 * SLIP, MIN_DOLLARS / 1e6),
+         INDEX + " and 'same list' are the returns over the same days as each trade.",
+         "Same list = its stocks that were $5+ and traded enough on the signal day.",
+         "The list is TODAY'S companies, so every past number is flattered. 'Same list' carries",
          "most of that same flattery, so beating it is the test that counts.", "", row("all", tr)]
     for k in KINDS:
         x = [r for r in tr if r["kind"] == k]
@@ -383,16 +403,21 @@ def summary(out, note=""):
             o.append(row(k.lower(), x))
     for y in sorted({r["signal"][:4] for r in tr}):
         o.append(row(y, [r for r in tr if r["signal"][:4] == y]))
-    months = {}
-    for r in tr:
-        months.setdefault(r["signal"][:7], []).append(r["ret"] - r["same"])
-    m = [float(np.mean(v)) for _, v in sorted(months.items())]
-    a, b = np.mean(m[:len(m) // 2]), np.mean(m[len(m) // 2:])
-    ok = np.mean(m) > 0 and tstat(m) >= 2 and a > 0 and b > 0
+    best = sorted(r["ret"] for r in tr)
+    o += ["", "Middle trade %+.2f%%. Average without the 1%% best trades %+.2f%%." % (
+        100 * np.median(best), 100 * np.mean(best[:-max(1, len(best) // 100)]))]
+    ok = True
+    for name, key in (("same list", "same"), (INDEX, "qqq")):
+        months = {}
+        for r in tr:
+            months.setdefault(r["signal"][:7], []).append(r["ret"] - r[key])
+        m = [float(np.mean(v)) for _, v in sorted(months.items())]
+        a, b = np.mean(m[:len(m) // 2]), np.mean(m[len(m) // 2:])
+        ok = ok and np.mean(m) > 0 and tstat(m) >= 2 and a > 0 and b > 0
+        o.append("Against %s, by month: average %+.2f%%, t %.1f, first half %+.2f%%, second half %+.2f%%" % (
+            name, 100 * np.mean(m), tstat(m), 100 * a, 100 * b))
     ex = float(np.mean([r["ret"] - r["same"] for r in tr]))
-    o += ["", "Against the same list, by month: average %+.2f%%, t %.1f, first half %+.2f%%, second half %+.2f%%" % (
-              100 * np.mean(m), tstat(m), 100 * a, 100 * b),
-          "Days without a trade: %d" % sum(r is None for r in out),
+    o += ["Days without a trade: %d" % sum(r is None for r in out),
           "VERDICT: %s" % ("PASS" if ok else "FAIL")]
     line = "Past replay: won %.0f%%, %+.1f%% a trade against its own list. %s." % (
         100 * np.mean([r["ret"] > 0 for r in tr]), 100 * ex, "Passed the test" if ok else "NOT a proven edge")
@@ -401,20 +426,25 @@ def summary(out, note=""):
 
 def history(years=8):
     today = datetime.date.today().isoformat()
-    uni, qqq = universe(), bars("QQQ", years, today)
+    uni, qqq = universe(), bars(INDEX, years, today)
     px = many(lambda u: bars(u[0], years, today), uni)
     st = [(u, b) for u, b in zip(uni, px) if b and len(b["d"]) > 260]
     facts = many(lambda x: company_facts(x[0][3]), st, 4)
-    have = sum(bool(f) for f in facts)
-    if len(st) < 0.8 * TOP or have < 0.8 * len(st):
-        raise RuntimeError("history needs more data: prices %d, results %d" % (len(st), have))
+    got, have = sum(f is not None for f in facts), sum(bool(f) for f in facts)
+    if len(st) < 0.8 * TOP or got < 0.9 * len(st):
+        raise RuntimeError("history needs more data: prices %d, downloads %d" % (len(st), got))
     text, js = summary(replay(st, facts, qqq), "%d stocks with prices, %d with SEC results." % (len(st), have))
+    size = [float(np.mean((b["c"] * b["v"])[-20:])) for _, b in st]
+    text += "\nCheck of the list: typical stock trades $%.1fM a day. First: %s. Last: %s." % (
+        np.median(size) / 1e6, ", ".join(u[0] for u, _ in st[:5]), ", ".join(u[0] for u, _ in st[-5:]))
     HISTORY.write_text(text + "\n")
     RECORD.write_text(json.dumps(js) + "\n")
     print(text)
 
 
 if __name__ == "__main__":
+    if len(sys.argv) > 2:
+        use_tier(sys.argv.pop())
     if sys.argv[1:] == ["history"]:
         history()
     elif sys.argv[1:] == ["preview"]:

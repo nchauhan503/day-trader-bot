@@ -222,3 +222,21 @@ Nasdaq companies, send one signal a day with reason, entry, exit and horizon.
   Live       paper only. Every message shows the paper record and whether the
              replay passed. A FAIL does not stop the messages, because the user
              asked for them, but it is stated in each one.
+
+S8 result (2026-12-30): FAIL. 1,563 trades, +1.45% each against +1.99% for QQQ.
+
+----------------------------------------------------------------------------
+S9  the S8 rule on smaller companies   (registered 2026-12-30, before any run)
+
+Asked for by the user after S8 failed. Reason it could differ: fewer analysts
+and big funds follow these companies. Same checks, ranking, entry and exits as S8.
+
+  Tier 2     Nasdaq companies ranked about 501 to 1000, $3M+ traded a day,
+             0.25% slippage each side
+  Tier 3     ranked about 1001 to 1500, $1M+ a day, 0.50% slippage each side
+  PASS       mean by month above zero, t >= 2, above zero in both halves,
+             against BOTH IWM and the tradable stocks of the same list.
+             Two tiers are tested, so one pass is weaker than it looks.
+  Caution    small companies fail and delist far more often, and those are
+             missing from today's list. Raw returns and the gap to IWM are
+             flattered more than in S8.
