@@ -1,0 +1,24 @@
+One signal a day, companies 501 to 1000, replayed 2020-01-02 to 2026-12-14. 474 stocks with prices, 414 with SEC results.
+Slippage 0.25% each side. Minimum daily trading $3M.
+IWM and 'same list' are the returns over the same days as each trade.
+Same list = its stocks that were $5+ and traded enough on the signal day.
+The list is TODAY'S companies, so every past number is flattered. 'Same list' carries
+most of that same flattery, so beating it is the test that counts.
+
+all           1016 trades  won  42%  win +10.9%  loss  -8.3%  avg -0.24%  IWM +0.38%  same list +0.46%
+short          843 trades  won  44%  win  +8.4%  loss  -6.6%  avg -0.02%  IWM +0.32%  same list +0.42%
+long           173 trades  won  34%  win +26.5%  loss -15.3%  avg -1.32%  IWM +0.69%  same list +0.65%
+2020           102 trades  won  53%  win +12.2%  loss  -7.2%  avg +3.07%  IWM +3.59%  same list +4.38%
+2021           194 trades  won  47%  win +10.8%  loss  -8.0%  avg +0.83%  IWM -0.73%  same list -1.12%
+2022            77 trades  won  34%  win +13.7%  loss  -9.7%  avg -1.79%  IWM -2.08%  same list -2.53%
+2023           119 trades  won  37%  win +13.6%  loss  -8.6%  avg -0.40%  IWM -0.27%  same list -0.82%
+2024           193 trades  won  40%  win  +8.0%  loss  -6.9%  avg -0.92%  IWM +0.10%  same list +0.16%
+2025           154 trades  won  38%  win +10.9%  loss  -8.0%  avg -0.76%  IWM +1.89%  same list +2.04%
+2026           177 trades  won  44%  win +10.3%  loss -10.3%  avg -1.35%  IWM +0.23%  same list +1.05%
+
+Middle trade -4.02%. Average without the 1% best trades -0.75%.
+Against same list, by month: average -0.62%, t -1.0, first half +0.89%, second half -2.12%
+Against IWM, by month: average -0.56%, t -1.0, first half +0.74%, second half -1.87%
+Days without a trade: 722
+VERDICT: FAIL
+Check of the list: typical stock trades $23.6M a day. First: ICUI, TRMD, ARQT, ROAD, EBC. Last: WRD, OCSL, TRNS, SWIM, DCBO.

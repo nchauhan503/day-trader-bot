@@ -1,0 +1,24 @@
+One signal a day, companies 1001 to 1500, replayed 2020-01-02 to 2026-12-08. 454 stocks with prices, 382 with SEC results.
+Slippage 0.50% each side. Minimum daily trading $1M.
+IWM and 'same list' are the returns over the same days as each trade.
+Same list = its stocks that were $5+ and traded enough on the signal day.
+The list is TODAY'S companies, so every past number is flattered. 'Same list' carries
+most of that same flattery, so beating it is the test that counts.
+
+all            481 trades  won  37%  win +11.2%  loss  -9.9%  avg -2.08%  IWM -0.26%  same list -0.87%
+short          412 trades  won  38%  win  +8.5%  loss  -8.4%  avg -1.95%  IWM -0.21%  same list -0.49%
+long            69 trades  won  30%  win +31.1%  loss -17.8%  avg -2.89%  IWM -0.58%  same list -3.14%
+2020            56 trades  won  34%  win +13.7%  loss  -8.4%  avg -0.87%  IWM +2.34%  same list +3.23%
+2021            85 trades  won  38%  win +11.3%  loss -12.9%  avg -3.81%  IWM -0.90%  same list -2.07%
+2022            46 trades  won  28%  win +13.1%  loss  -9.2%  avg -2.93%  IWM -0.74%  same list -1.37%
+2023            54 trades  won  39%  win  +8.9%  loss  -8.4%  avg -1.68%  IWM +0.02%  same list -1.71%
+2024            64 trades  won  47%  win  +7.7%  loss  -8.9%  avg -1.14%  IWM -1.21%  same list -1.53%
+2025            79 trades  won  32%  win +12.9%  loss  -9.7%  avg -2.57%  IWM +0.79%  same list -0.05%
+2026            97 trades  won  39%  win +11.9%  loss  -9.9%  avg -1.32%  IWM -1.36%  same list -1.73%
+
+Middle trade -5.77%. Average without the 1% best trades -2.61%.
+Against same list, by month: average -1.98%, t -3.4, first half -2.04%, second half -1.92%
+Against IWM, by month: average -2.73%, t -4.6, first half -2.85%, second half -2.60%
+Days without a trade: 1260
+VERDICT: FAIL
+Check of the list: typical stock trades $5.9M a day. First: AVO, AHG, VSTM, HFWA, HPK. Last: ROMA, FRD, GFUZ, CV, SHOE.
