@@ -1,0 +1,61 @@
+BIG-MOVE WATCHLIST  made 2026-12-30, prices to 2026-12-29
+Results expected in the next 21 days: 10 companies. The 10 that usually move most:
+Direction is NOT predicted. Dates are guesses from last year. Check the company's site.
+
+NFLX  Netflix Inc  $63.03
+  Results around Tue Jan 19. Usually moves 8% on results, against 1.7% on a normal day.
+  Last 12: up 4, down 8. Best +11%, worst -10%.
+  No notable insider buying in the last 60 days.
+
+JBHT  Hunt J B Transport Services Inc  $226.91
+  Results around Thu Jan 14. Usually moves 7% on results, against 1.1% on a normal day.
+  Last 12: up 6, down 6. Best +22%, worst -8%.
+  No notable insider buying in the last 60 days.
+
+PSMT  Pricesmart Inc  $160.22
+  Results around Wed Jan 6. Usually moves 5% on results, against 1.0% on a normal day.
+  Last 12: up 5, down 7. Best +7%, worst -13%.
+  No notable insider buying in the last 60 days.
+
+IBKR  Interactive Brokers Group, Inc.  $81.66
+  Results around Tue Jan 19. Usually moves 4% on results, against 2.0% on a normal day.
+  Last 12: up 5, down 7. Best +9%, worst -9%.
+  No notable insider buying in the last 60 days.
+
+UAL  United Airlines Holdings, Inc.  $107.88
+  Results around Tue Jan 19. Usually moves 4% on results, against 1.9% on a normal day.
+  Last 12: up 7, down 5. Best +17%, worst -6%.
+  No notable insider buying in the last 60 days.
+
+FAST  Fastenal Co  $52.40
+  Results around Tue Jan 19. Usually moves 3% on results, against 1.1% on a normal day.
+  Last 12: up 8, down 4. Best +10%, worst -7%.
+  No notable insider buying in the last 60 days.
+
+WTFC  Wintrust Financial Corp  $130.95
+  Results around Tue Jan 19. Usually moves 3% on results, against 0.7% on a normal day.
+  Last 12: up 9, down 3. Best +5%, worst -5%.
+  No notable insider buying in the last 60 days.
+
+ZION  Zions Bancorporation, National Association /Ut/  $56.22
+  Results around Tue Jan 19. Usually moves 2% on results, against 0.8% on a normal day.
+  Last 12: up 7, down 5. Best +6%, worst -4%.
+  No notable insider buying in the last 60 days.
+
+BOKF  Bok Financial Corp  $113.07
+  Results around Fri Jan 15. Usually moves 1% on results, against 0.8% on a normal day.
+  Last 12: up 4, down 8. Best +3%, worst -3%.
+  No notable insider buying in the last 60 days.
+
+ONB  Old National Bancorp /In/  $21.35
+  Results around Wed Jan 20. Usually moves 1% on results, against 0.9% on a normal day.
+  Last 12: up 8, down 4. Best +5%, worst -3%.
+  No notable insider buying in the last 60 days.
+
+DOES IT WORK? Checked on 8728 past results, using only what was known before each.
+  calm    typical move  3.0%   moved 10%+:  7%   rose 20%+:  0.3%   fell 20%+:  0.4%   up 52% of the time
+  middle  typical move  4.5%   moved 10%+: 18%   rose 20%+:  1.8%   fell 20%+:  1.1%   up 52% of the time
+  jumpy   typical move  6.9%   moved 10%+: 34%   rose 20%+:  6.3%   fell 20%+:  4.0%   up 52% of the time
+  Date guess: within 3 days 70% of the time, within 7 days 93%
+
+Research only. Not advice, not a buy list.
