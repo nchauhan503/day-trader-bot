@@ -1,0 +1,19 @@
+S8 one signal a day, replayed 2020-01-02 to 2026-12-14. 482 stocks with prices, 424 with SEC results.
+QQQ and 'same list' are the returns over the same days as each trade.
+The list is TODAY'S 500 largest, so every past number is flattered. 'Same list' carries
+most of that same flattery, so beating it is the test that counts.
+
+all           1563 trades  won  44%  win +15.2%  loss  -9.2%  avg +1.45%  QQQ +1.99%  same list +4.23%
+short          880 trades  won  45%  win  +8.1%  loss  -6.0%  avg +0.32%  QQQ +0.64%  same list +1.10%
+long           683 trades  won  42%  win +25.0%  loss -13.2%  avg +2.92%  QQQ +3.72%  same list +8.26%
+2020           225 trades  won  48%  win +16.4%  loss  -7.8%  avg +3.68%  QQQ +4.90%  same list +16.85%
+2021           251 trades  won  41%  win +14.5%  loss  -9.2%  avg +0.56%  QQQ +1.52%  same list +0.29%
+2022           165 trades  won  33%  win  +9.9%  loss  -8.3%  avg -2.35%  QQQ -2.08%  same list -0.63%
+2023           235 trades  won  49%  win +11.5%  loss  -7.1%  avg +2.01%  QQQ +4.36%  same list +3.13%
+2024           243 trades  won  49%  win +13.8%  loss  -8.9%  avg +2.23%  QQQ +1.33%  same list +2.32%
+2025           240 trades  won  45%  win +18.2%  loss  -9.1%  avg +3.29%  QQQ +2.32%  same list +4.51%
+2026           204 trades  won  37%  win +21.9%  loss -13.6%  avg -0.54%  QQQ +0.31%  same list +2.28%
+
+Against the same list, by month: average -2.69%, t -2.4, first half -4.17%, second half -1.21%
+Days without a trade: 158
+VERDICT: FAIL
