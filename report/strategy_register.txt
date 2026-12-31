@@ -191,3 +191,32 @@ Question from the user: across common chart rules and industries, do a few work?
   Otherwise  REJECT. A pair that only works after 2015 does not count: picking
              it would use the test years to choose it.
   No rule, setting or sector may be added to S7 after the first run.
+
+----------------------------------------------------------------------------
+S8  one stock signal a day   (registered 2026-12-30, before any run)
+
+Asked for by the user: read fundamentals and the chart of the 500 largest
+Nasdaq companies, send one signal a day with reason, entry, exit and horizon.
+
+  Universe   500 largest Nasdaq-listed companies that file with the SEC, one
+             share class each. Price $5+, average daily trading $20M+.
+  Chart      close > 50-day average > 200-day average, 12-month return to last
+             month above zero, close no more than 4 ATR above the 50-day.
+  Business   latest quarter's EPS and sales up on a year ago, operating margin
+             above zero, quarter ended within 200 days. As filed, by filing date.
+             Foreign companies that do not file 10-Qs drop out.
+  Pick       best average rank on 12-month return, EPS growth, sales growth and
+             margin. Not already open, not picked in the last 20 sessions.
+             No name qualifies = no trade that day.
+  Horizon    LONG if sales growth is 10%+ and margin 15%+, otherwise SHORT.
+  Entry      next session only, limit = close + 0.5 ATR
+  Exit       SHORT  stop 2 ATR below the close, target 3 ATR above, 20 sessions
+             LONG   stop 4 ATR below the close, target 8 ATR above, 126 sessions
+             A day that touches both counts as the stop. 5 bps slippage a side.
+  Test       replay over up to 8 years. PASS = beats the average stock in the
+             same list over the same days: mean by month above zero, t >= 2, and
+             above zero in both halves. The list is today's 500, so raw past
+             returns are flattered and are not evidence.
+  Live       paper only. Every message shows the paper record and whether the
+             replay passed. A FAIL does not stop the messages, because the user
+             asked for them, but it is stated in each one.

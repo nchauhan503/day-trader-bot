@@ -23,6 +23,8 @@ from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent
 INTRADAY_ALERTS = False
+DAILY_SIGNAL = False          # off until the user turns it on
+PICK_STATUS = ROOT / "report" / "daily_pick_status.json"
 PT = ZoneInfo("America/Los_Angeles")
 REPORT = ROOT / "report" / "latest.txt"
 HISTORY = ROOT / "report" / "history"
@@ -66,6 +68,37 @@ def push_report(topic):
         print("ntfy push failed: %s" % exc, file=sys.stderr)
 
 
+def push_text(topic, title, text):
+    if not topic:
+        print("%s not pushed (no topic)" % title)
+        return
+    req = urllib.request.Request("https://ntfy.sh/" + topic, data=text.encode("utf-8"), method="POST")
+    req.add_header("Title", title)
+    try:
+        with urllib.request.urlopen(req, timeout=20) as r:
+            print("%s pushed to ntfy (%s)" % (title, r.status))
+    except Exception as exc:
+        print("ntfy push failed: %s" % exc, file=sys.stderr)
+
+
+def daily_signal(now, topic):
+    """One paper signal before the open. Retries each pass, and says so if it gives up."""
+    if not (now.weekday() < 5 and datetime.time(5) <= now.time() < datetime.time(6, 25)):
+        return
+    try:
+        import daily_pick
+        text = daily_pick.signal()
+        if text:
+            push_text(topic, "Daily paper signal", text)
+    except Exception as exc:
+        print("daily signal failed: %s" % exc, file=sys.stderr)
+        day = now.strftime("%Y-%m-%d")
+        told = PICK_STATUS.exists() and json.loads(PICK_STATUS.read_text()).get("failed") == day
+        if now.time() >= datetime.time(6, 5) and not told:
+            PICK_STATUS.write_text(json.dumps({"failed": day, "detail": str(exc)}) + "\n")
+            push_text(topic, "Daily paper signal", "No signal today: the data was incomplete.")
+
+
 def publish_local(src, dest):
     if src.exists():
         dest.parent.mkdir(parents=True, exist_ok=True)
@@ -97,6 +130,8 @@ def main():
         publish_local(LOCAL_WATCHLIST, SAVED_WATCHLIST)
     else:
         print("morning scan skipped")
+    if DAILY_SIGNAL:
+        daily_signal(now, topic)
 
     # The watchlist has to be in report/ before the buy/sell pass. A later
     # GitHub run only has what the previous run committed.

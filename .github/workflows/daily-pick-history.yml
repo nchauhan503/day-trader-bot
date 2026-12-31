@@ -1,0 +1,38 @@
+name: daily-pick-history
+
+# Manual. Replays the daily signal rule over past years. Sends nothing.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  history:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install numpy
+      - name: Replay
+        env:
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+        run: |
+          mkdir -p trader
+          python -c "import json,os;ua=os.environ.get('SEC_USER_AGENT');ua and json.dump({'sec_user_agent':ua},open('trader/config.json','w'))"
+          python daily_pick.py history
+          python daily_pick.py preview
+      - name: Save the report
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add report/daily_pick_history.txt report/daily_pick_history.json report/daily_pick_preview.txt
+          git diff --cached --quiet && exit 0
+          git commit -m "daily-pick: history replay"
+          git pull --rebase origin main
+          git push

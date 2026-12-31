@@ -48,6 +48,7 @@ jobs:
           if d:
               json.dump(d, open(p, "w"))
           PY
+          pip install -q numpy || echo "numpy missing: no daily signal this pass"
           python live.py
 
       - name: Publish whatever changed
