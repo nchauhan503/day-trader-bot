@@ -1,0 +1,51 @@
+ETF rules S4-S6, monthly, 10 bps cost per side, dividends included.
+A look at history, not a forward result. Rules fixed before the run.
+
+S4 sector momentum  2003-08-01 to 2026-12-30
+  [all]
+  rule                   CAGR    9.5%  vol  14.5%  Sharpe  0.55  worst drop  -24.9%
+  hold SPY               CAGR   10.9%  vol  18.5%  Sharpe  0.54  worst drop  -55.2%
+  [first half]
+  rule                   CAGR   10.0%  vol  14.7%  Sharpe  0.55  worst drop  -24.9%
+  hold SPY               CAGR    8.8%  vol  19.3%  Sharpe  0.40  worst drop  -55.2%
+  [second half]
+  rule                   CAGR    9.0%  vol  14.4%  Sharpe  0.56  worst drop  -18.6%
+  hold SPY               CAGR   13.0%  vol  17.7%  Sharpe  0.69  worst drop  -33.7%
+  months: rule      up 63% of the time, average up +2.9%, average down -2.8%
+  months: hold SPY  up 66% of the time, average up +3.2%, average down -3.5%
+  traded 7.1x the portfolio a year
+  nearby settings: Sharpe 0.41 to 0.61, 6 of 9 above SPY's 0.54
+  VERDICT: FAIL
+
+S5 five-asset trend  2005-12-01 to 2026-12-30
+  [all]
+  rule                   CAGR    5.7%  vol   8.0%  Sharpe  0.49  worst drop  -16.2%
+  hold SPY               CAGR   10.7%  vol  19.2%  Sharpe  0.51  worst drop  -55.2%
+  [first half]
+  rule                   CAGR    6.3%  vol   8.8%  Sharpe  0.47  worst drop  -15.0%
+  hold SPY               CAGR    7.0%  vol  20.4%  Sharpe  0.31  worst drop  -55.2%
+  [second half]
+  rule                   CAGR    5.1%  vol   7.2%  Sharpe  0.51  worst drop  -16.2%
+  hold SPY               CAGR   14.5%  vol  17.9%  Sharpe  0.75  worst drop  -33.7%
+  months: rule      up 63% of the time, average up +1.7%, average down -1.6%
+  months: hold SPY  up 67% of the time, average up +3.3%, average down -3.7%
+  traded 3.5x the portfolio a year
+  nearby settings: Sharpe 0.49 to 0.54, 2 of 3 above SPY's 0.51
+  VERDICT: FAIL
+
+S6 SPY trend  2003-08-01 to 2026-12-30
+  [all]
+  rule                   CAGR    8.2%  vol  12.7%  Sharpe  0.53  worst drop  -29.6%
+  hold SPY               CAGR   10.9%  vol  18.5%  Sharpe  0.54  worst drop  -55.2%
+  [first half]
+  rule                   CAGR   10.5%  vol  12.4%  Sharpe  0.67  worst drop  -21.1%
+  hold SPY               CAGR    8.8%  vol  19.3%  Sharpe  0.40  worst drop  -55.2%
+  [second half]
+  rule                   CAGR    6.0%  vol  12.9%  Sharpe  0.39  worst drop  -29.6%
+  hold SPY               CAGR   13.0%  vol  17.7%  Sharpe  0.69  worst drop  -33.7%
+  months: rule      up 65% of the time, average up +2.4%, average down -2.4%
+  months: hold SPY  up 66% of the time, average up +3.2%, average down -3.5%
+  traded 3.0x the portfolio a year
+  nearby settings: Sharpe 0.53 to 0.66, 2 of 3 above SPY's 0.54
+  VERDICT: FAIL
+
